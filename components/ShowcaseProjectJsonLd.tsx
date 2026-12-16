@@ -35,7 +35,7 @@ export async function ShowcaseProjectJsonLd({ projectId, locale }: Props) {
   const tShowcase = await getTranslations({ locale, namespace: "showcase" });
   let name = tShowcase(`${projectId}.title`);
   let description = tShowcase(`${projectId}.description`);
-  let locality = tShowcase(`${projectId}.location`);
+  const locality = tShowcase(`${projectId}.location`);
 
   if (ns) {
     try {

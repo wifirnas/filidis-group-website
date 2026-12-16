@@ -6,7 +6,8 @@
     "dev": "next dev --turbopack",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit"
   },
   "dependencies": {
     "@swc/helpers": "0.5.23",
@@ -16,10 +17,8 @@
     "react-dom": "^19.0.0",
     "resend": "^6.10.0"
   },
-  "eslintConfig": {
-    "extends": "next/core-web-vitals"
-  },
   "devDependencies": {
+    "@eslint/eslintrc": "^3.3.7",
     "@tailwindcss/postcss": "^4.0.0",
     "@types/node": "^22.0.0",
     "@types/react": "^19.0.0",
