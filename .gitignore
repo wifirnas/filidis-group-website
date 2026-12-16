@@ -34,3 +34,7 @@ yarn-error.log*
 
 # typescript build cache
 tsconfig.tsbuildinfo
+
+# project media (~1 GB) is not part of the public repo — served via app/media-fallback
+/public/yliko/
+/public/Video/

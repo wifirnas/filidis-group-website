@@ -6,8 +6,23 @@ import { fileURLToPath } from "url";
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const withNextIntl = createNextIntlPlugin("./i18n/request.ts");
 
+/**
+ * Project media (~1 GB of photos/videos) is not committed to this public repo.
+ * `afterFiles` rewrites run only when no file in /public matches (and before the
+ * `[locale]/[...rest]` catch-all), so a missing /yliko/* or /Video/* asset is
+ * handed to app/media-fallback, which streams it from the live site.
+ * Real files always win; set MEDIA_FALLBACK_ORIGIN="" to turn this off.
+ */
+const MEDIA_DIRS = ["yliko", "Video"];
+
 const nextConfig: NextConfig = {
   outputFileTracingRoot: path.join(__dirname),
+  async rewrites() {
+    return MEDIA_DIRS.map((dir) => ({
+      source: `/${dir}/:path*`,
+      destination: `/media-fallback/${dir}/:path*`,
+    }));
+  },
   async redirects() {
     return [
       {
