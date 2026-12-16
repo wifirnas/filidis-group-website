@@ -1,12 +1,14 @@
 # Filidis Group: construction & real estate website
 
-This is the production website I designed and built for **Filidis Group**, a construction, renovation and real-estate investment company in Athens, Greece. The site is in Greek, English and Russian. It shows the company's projects and turns visitors into leads through a contact form and a multi-step project estimate wizard.
+This repository presents the website I designed and built for **Filidis Group**, a construction, renovation and real-estate investment company in Athens, Greece. The site is in Greek, English and Russian. It shows the company's projects and turns visitors into leads through a contact form and a multi-step project estimate wizard.
+
+> **Public display repository.** This is **not** the codebase of the live project running at [filidisgroup.gr](https://filidisgroup.gr). It is a separate repository I prepared so that others can see how the project was built. The production project lives in a private repository with its own configuration, credentials, media and deployment setup, and none of these are included here.
 
 **Live site:** the website is running in production at **[filidisgroup.gr](https://filidisgroup.gr)**. Open it to see the current version, including the [projects](https://filidisgroup.gr/erga), the [project estimate wizard](https://filidisgroup.gr/ektimisi) and the [English version](https://filidisgroup.gr/en).
 
 ![CI](https://github.com/wifirnas/filidis-group-website/actions/workflows/ci.yml/badge.svg)
 
-**Stack:** Next.js 15 (App Router), React 19, TypeScript (strict), Tailwind CSS v4, next-intl, Resend, deployed on AWS Amplify.
+**Stack:** Next.js 15 (App Router), React 19, TypeScript (strict), Tailwind CSS v4, next-intl, Resend. The live site is hosted on AWS Amplify.
 
 ![Home page](docs/screenshots/home.webp)
 
@@ -24,7 +26,7 @@ This is the production website I designed and built for **Filidis Group**, a con
 
 Filidis Group was a client of mine. I built the site end to end: the information architecture, the UI, the multilingual routing, the lead forms and their API, the analytics and consent setup, the SEO, and the deployment. I have kept developing it since March 2026 as the company adds projects and services. The technical decisions are mine. They include static generation of every page per locale, keeping analytics off until the visitor consents, and sending leads to Meta server-side so they are not lost to ad blockers.
 
-**This repository is a public showcase of the code, not the repository the site deploys from.** The production project has its own environment configuration, credentials and hosting setup, which are not included here (see [About this repository](#about-this-repository)).
+**This repository is for public display only.** It does not deploy anywhere and is not the code the live site runs from (see [About this repository](#about-this-repository)).
 
 **Tools.** I used AI coding tools as assistants during implementation. The product and architecture decisions, and the responsibility for the code, are mine.
 
@@ -89,13 +91,16 @@ The project photos and videos come to about 1 GB, so they are not in this reposi
 
 ## About this repository
 
-This is a public copy of the private repository the production site deploys from. Compared with the private repository:
+This repository exists for **public display**: to show the structure, code quality and engineering decisions behind the Filidis Group website. It is **not** the production project behind [filidisgroup.gr](https://filidisgroup.gr) and is not deployed. The production project is kept in a separate, private repository.
 
-- the earlier commit history was not carried over
-- secrets, tracking IDs and the client's internal marketing runbooks have been removed
-- the media files are not included (see above)
+The display version was prepared from that work and differs from production:
 
-Everything else is the same code that runs on [filidisgroup.gr](https://filidisgroup.gr). The business details and copy in the code (address, phone numbers, project descriptions, published Google reviews) are the same public information the live site shows.
+- it has its own commit history; the production history is not included
+- secrets, credentials, tracking IDs and the client's internal marketing documents are not included
+- the project photos and videos are not included (see [Media](#media))
+- it adds things that only exist for running it as a demo, such as the media fallback proxy
+
+The business details in the content (address, phone numbers, project descriptions, published Google reviews) are the same public information shown on the live site.
 
 ## Rights
 
