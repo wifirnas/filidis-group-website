@@ -1,0 +1,69 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-gold: #c9a962;
+  --color-brand-gold-dark: #a88b4a;
+  --color-brand-navy: #04124d;
+  --color-brand-navy-dark: #052a66;
+  --color-surface-cream: #f9f7f5;
+  --color-text-muted: #555555;
+  --color-text-heading: #2a2a2a;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    font-family: var(--font-montserrat), system-ui, sans-serif;
+  }
+  h1,
+  h2,
+  h3,
+  .font-heading {
+    font-family: var(--font-playfair), var(--font-noto-serif-greek), Georgia,
+      ui-serif, serif;
+  }
+  .font-hero-title {
+    font-family: var(--font-hero-title), Georgia, ui-serif, serif;
+  }
+}
+
+.site-main {
+  scroll-margin-top: 7.5rem;
+}
+
+@keyframes contact-fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.contact-fade-up {
+  animation: contact-fade-up 0.65s ease-out both;
+}
+
+.contact-fade-up-delay-1 {
+  animation-delay: 0.1s;
+}
+
+.contact-fade-up-delay-2 {
+  animation-delay: 0.2s;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .contact-fade-up,
+  .contact-fade-up-delay-1,
+  .contact-fade-up-delay-2 {
+    animation: none;
+  }
+}

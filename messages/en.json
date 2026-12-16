@@ -1,0 +1,2524 @@
+{
+  "common": {
+    "home": "Home",
+    "company": "Company",
+    "projects": "Projects",
+    "investPrograms": "Investment Programmes",
+    "contact": "Contact",
+    "renovations": "Renovations",
+    "terms": "Terms of Use",
+    "privacy": "Privacy Policy",
+    "menu": "Menu",
+    "mainNav": "Main navigation",
+    "close": "Close",
+    "closeMenu": "Close menu",
+    "allRights": "All rights reserved",
+    "social": "Social media",
+    "navigation": "Navigation",
+    "homeAria": "Go to homepage",
+    "comingSoon": "Coming soon",
+    "viewProject": "View project",
+    "seeAllProjects": "All projects",
+    "continueInGreek": "Continue in Greek",
+    "areas": "Service areas",
+    "guides": "Guides"
+  },
+  "language": {
+    "title": "Filidis Group",
+    "subtitle": "Επιλέξτε γλώσσα / Choose your language / Выберите язык",
+    "choose": "Choose language",
+    "dismiss": "Continue in Greek",
+    "switcherAria": "Choose language"
+  },
+  "nav": {
+    "home": "Home",
+    "renovations": "Renovations",
+    "projects": "Projects",
+    "invest": "Investments",
+    "company": "Company",
+    "contact": "Contact",
+    "reno": {
+      "spitiou": "Home Renovation",
+      "kouzinas": "Kitchen Renovation",
+      "mpaniou": "Bathroom Renovation",
+      "airbnb": "Airbnb Renovation",
+      "xenodocheiou": "Hotel Renovation",
+      "epaggelmatikou": "Commercial Space Renovation"
+    },
+    "renoShort": {
+      "spitiou": "Home",
+      "kouzinas": "Kitchen",
+      "mpaniou": "Bathroom",
+      "airbnb": "Airbnb",
+      "xenodocheiou": "Hotel",
+      "epaggelmatikou": "Commercial"
+    },
+    "projectsMenu": {
+      "upcoming": "Coming soon",
+      "completed": "Completed projects"
+    }
+  },
+  "footer": {
+    "blurb": "With decades of experience in the real estate sector, we handle property sales, renovations and estate management across Athens.",
+    "copyright": "© {year} Filidis Group. All rights reserved.",
+    "designedBy": "Designed & developed by",
+    "agencyName": "WeGetItDoneAI",
+    "agencyTagline": "WEBSITES | AUTOMATIONS | AI SOLUTIONS",
+    "agencyAria": "WeGetItDoneAI — websites and AI solutions (opens in a new tab)",
+    "areas": "Areas"
+  },
+  "cookie": {
+    "title": "Cookie Notice",
+    "body": "We use cookies (Google and Meta – Facebook/Instagram) for traffic analysis and advertising to improve our services and deliver personalised content. You may accept or decline their use.",
+    "accept": "Accept",
+    "reject": "Decline",
+    "privacyLink": "Privacy Policy"
+  },
+  "site": {
+    "tagline": "Construction & Real Estate Investment Company",
+    "taglineEl": "Κατασκευαστική & Επενδυτική Εταιρεία Ακινήτων",
+    "city": "Agios Dimitrios"
+  },
+  "home": {
+    "metaTitle": "Filidis Group | Construction & Real Estate Investment Company Athens",
+    "metaDescription": "Filidis Group handles property sales, renovations and construction in Athens. Trust our decades of expertise in the Greek real estate market.",
+    "hero": {
+      "titleLine1": "Construction & Real Estate",
+      "titleLine2": "Investment Company",
+      "imageAlt": "Modern residential building in Athens – Filidis Group"
+    },
+    "intro": {
+      "title": "Comprehensive real estate services under one roof",
+      "body": "<strong>Filidis Group</strong> is a construction and real estate investment company headquartered in Athens. With decades of industry experience, we provide end-to-end services covering property sales, renovations and construction — delivering reliability, transparency and outstanding results for every client."
+    },
+    "services": {
+      "saleTitle": "Property Sales",
+      "saleAlt": "Real estate brokerage services in Athens",
+      "renoTitle": "Renovations",
+      "renoAlt": "Professional renovation of residential and commercial properties",
+      "worksTitle": "Construction Works",
+      "worksAlt": "Construction projects and technical installations",
+      "renoOptionsAria": "Renovation options",
+      "renoSheetHint": "Select a renovation type for more information",
+      "close": "Close"
+    },
+    "why": {
+      "title": "Why choose Filidis Group",
+      "p1": "We possess decades of experience in the Athens property market, with deep knowledge of both the residential sector and the investment opportunities this dynamic city offers.",
+      "p2": "<strong>Filidis Group</strong> approaches every project with full professional accountability — from the initial consultation through to property handover — ensuring complete transparency and strict adherence to agreed timelines.",
+      "p3": "Our team includes certified civil engineers, architects and property specialists, enabling us to address every client requirement from a single, trusted source.",
+      "cta": "Request a quote"
+    },
+    "projects": {
+      "title": "Recent Projects",
+      "seeAll": "View all projects",
+      "carouselAria": "Recent projects carousel",
+      "carouselTabs": "Project {current} of {total}",
+      "goToProject": "Go to project {n}",
+      "previousProject": "Previous project",
+      "nextProject": "Next project"
+    },
+    "upcoming": {
+      "title": "Coming Soon Properties",
+      "subtitle": "Properties currently under renovation or construction that will soon become available.",
+      "seeAll": "View all coming soon properties",
+      "carouselAria": "Coming soon properties carousel",
+      "goToProject": "Go to property {n}",
+      "previousProject": "Previous property",
+      "nextProject": "Next property"
+    },
+    "testimonials": {
+      "title": "What our clients say",
+      "reviewsOnGoogle": "Reviews on Google",
+      "carouselAria": "Client testimonials carousel",
+      "carouselTabs": "Review {current} of {total}",
+      "goToReview": "Go to review {n}",
+      "seeAllOnGoogle": "See all reviews on Google"
+    },
+    "cta": {
+      "ownersEyebrow": "For Property Owners",
+      "ownersTitle": "Thinking of selling or renovating your property?",
+      "ownersButton": "Request a quote",
+      "ownersAlt": "Property owner in consultation with a Filidis Group adviser",
+      "buyersEyebrow": "For Buyers",
+      "buyersTitle": "Looking for the perfect property in Athens?",
+      "buyersButton": "Browse available properties",
+      "buyersAlt": "Modern apartment in Athens – Filidis Group"
+    },
+    "contact": {
+      "title": "Get in touch",
+      "subtitle": "We are here to answer any question you may have. Fill in the form and we will get back to you as soon as possible."
+    }
+  },
+  "showcase": {
+    "nikaia-loft-55": {
+      "title": "Nikaia Loft 55 sq.m.",
+      "location": "Nikaia, Athens",
+      "area": "55 sq.m.",
+      "status": "Completed",
+      "type": "Residential",
+      "description": "Full renovation of a 55 sq.m. loft apartment in Nikaia. Contemporary open-plan living design, industrial accents and comprehensive energy upgrades."
+    },
+    "glyfada-odontiatriki": {
+      "title": "Glyfada – Dental Clinic",
+      "location": "Glyfada, Athens",
+      "area": "80 sq.m.",
+      "status": "Completed",
+      "type": "Commercial Space",
+      "description": "Conversion and fit-out of an 80 sq.m. space into a modern dental clinic in Glyfada. Full MEP installation, zoned air conditioning and medical-grade surfaces."
+    },
+    "peiraeas-kamina-thiras-45": {
+      "title": "Piraeus Kaminia – Thiras 45 sq.m.",
+      "location": "Kaminia, Piraeus",
+      "area": "45 sq.m.",
+      "status": "Completed",
+      "type": "Residential",
+      "description": "Complete renovation of a 45 sq.m. dwelling in Kaminia, Piraeus. New spatial layout, contemporary kitchen, bathroom refurbishment and energy-efficient windows."
+    },
+    "peiraeas-odysea-androutsou-72": {
+      "title": "Piraeus – Androutsou 72 sq.m.",
+      "location": "Piraeus",
+      "area": "72 sq.m.",
+      "status": "Completed",
+      "type": "Residential",
+      "description": "Full renovation of a 72 sq.m. apartment in Piraeus, Androutsou Street. Open-plan living-kitchen, two bedrooms with fitted wardrobes and contemporary bathrooms."
+    },
+    "kallithea-irakleous-81": {
+      "title": "Kallithea – Irakleous 81 sq.m.",
+      "location": "Kallithea, Athens",
+      "area": "81 sq.m.",
+      "status": "Completed",
+      "type": "Residential",
+      "description": "Comprehensive renovation of an 81 sq.m. apartment in Kallithea. New flooring, plasterboard partitions, full electrical rewire, contemporary kitchen and two bathrooms."
+    },
+    "akadimia-platonos-1200": {
+      "title": "Akadimia Platonos – 1,200 sq.m.",
+      "location": "Akadimia Platonos, Athens",
+      "area": "1,200 sq.m.",
+      "status": "Completing soon",
+      "type": "Construction Project",
+      "description": "Large-scale construction project of 1,200 sq.m. in Akadimia Platonos. Multi-storey residential building comprising 12 modern apartments, underground parking and ground-floor commercial units."
+    },
+    "palaio-faliro-euripidou-85": {
+      "title": "Palaio Faliro – Euripidou 85 sq.m.",
+      "location": "Euripidou, Palaio Faliro",
+      "area": "85 sq.m.",
+      "status": "In progress",
+      "type": "Home renovation",
+      "description": "Full renovation of an 85 sq.m. apartment on Euripidou Street, Palaio Faliro. New installations, contemporary kitchen, laminate flooring and new bedroom wardrobes."
+    },
+    "peuki-kolokotroni-90": {
+      "title": "Peuki – Kolokotroni 90 sq.m.",
+      "location": "Kolokotroni, Peuki",
+      "area": "90 sq.m.",
+      "status": "Completed",
+      "type": "Home renovation",
+      "description": "Full renovation of a 90 sq.m. maisonette in Peuki. Modern kitchen, bathroom with concealed LED lighting, subtly lit staircase and new installations."
+    },
+    "glyfada-promytheos-49": {
+      "title": "Glyfada – Promytheos 49 sq.m.",
+      "location": "Promytheos, Glyfada",
+      "area": "49 sq.m.",
+      "status": "Completed",
+      "type": "Commercial space",
+      "description": "Full renovation of a 49 sq.m. psychology clinic on Promytheos Street, Glyfada. New installations, plasterboard ceilings with spotlights, new tiles and wooden floor replacement."
+    },
+    "athens-tsiller-28": {
+      "title": "Athens – Tsiller 30 sq.m.",
+      "location": "Tsiller, Ano Patisia",
+      "area": "30 sq.m.",
+      "status": "Completed",
+      "type": "Home renovation",
+      "description": "Complete renovation of a 30 sq.m. apartment in Ano Patisia, Tsiller: new installations, modern kitchen and bathroom, open layout."
+    },
+    "athens-mavili-60": {
+      "title": "Athens – Mavili 60 sq.m.",
+      "location": "Mavili, Athens",
+      "area": "60 sq.m.",
+      "status": "In progress",
+      "type": "Home renovation",
+      "description": "Full renovation of a 60 sq.m. apartment in Mavili, Athens. Project in progress aiming to create a modern, functional and elegant space."
+    },
+    "marousi-mesologgiou-112": {
+      "title": "Marousi – Mesologgiou 112 sq.m.",
+      "location": "Mesologgiou, Marousi",
+      "area": "112 sq.m.",
+      "status": "In progress",
+      "type": "Home renovation",
+      "description": "Full renovation of a 112 sq.m. ground-floor apartment in Marousi, in a quiet, green neighbourhood. Project in progress, with complete renewal of all spaces and installations."
+    },
+    "aigaleo-mpanio-4": {
+      "title": "Aigaleo – Bathroom renovation 4 sq.m.",
+      "location": "Aigaleo",
+      "area": "4 sq.m.",
+      "status": "Completed",
+      "type": "Bathroom renovation",
+      "description": "Full renovation of a 4 sq.m. bathroom in a 1975 ground-floor apartment in Aigaleo: new plumbing and electrics, new tiles, glass shower enclosure and LED mirror."
+    },
+    "athens-gkizi-lokridos-68": {
+      "title": "Athens – Gkizi, Lokridos 68 sq.m.",
+      "location": "Lokridos, Gkizi, Athens",
+      "area": "68 sq.m.",
+      "status": "In progress",
+      "type": "Home renovation",
+      "description": "Full renovation of a 68 sq.m. second-floor apartment in Gkizi: new electrical and plumbing, new windows, tiles replacing the old mosaic floor, a new kitchen and a home-office room."
+    },
+    "nikaia-filonos-40": {
+      "title": "Nikaia – Filonos 40 sq.m.",
+      "location": "Filonos, Nikaia",
+      "area": "40 sq.m.",
+      "status": "In progress",
+      "type": "Home renovation",
+      "description": "Full renovation of a 40 sq.m. first-floor apartment in Nikaia: new electrical and plumbing, aluminium windows, a new kitchen, laminate floors, bathroom renovation and full repainting."
+    }
+  },
+  "projectStatus": {
+    "completed": "COMPLETED",
+    "inProgress": "IN PROGRESS",
+    "completingSoon": "COMPLETING SOON"
+  },
+  "upcomingCard": {
+    "viewProject": "View project"
+  },
+  "upcomingPage": {
+    "metaTitle": "Coming Soon Properties | Filidis Group",
+    "metaDescription": "Discover properties currently under renovation or construction by Filidis Group that will soon become available.",
+    "heading": "Coming Soon Properties",
+    "intro": "Discover the properties currently under renovation or construction by Filidis Group. Be the first to learn about their availability.",
+    "interestTitle": "Interested in one of these properties?",
+    "interestBody": "Contact us for more information and be the first to hear about their availability.",
+    "interestButton": "Express interest"
+  },
+  "completedPage": {
+    "metaTitle": "Completed Projects | Filidis Group",
+    "metaDescription": "View completed renovation and construction projects by Filidis Group in Athens, Piraeus and Glyfada.",
+    "heading": "Completed Projects",
+    "intro": "Each completed project represents our commitment to outstanding quality, respect for the client and professional excellence. Below you will find a curated selection from our portfolio."
+  },
+  "contactForm": {
+    "name": "Full name",
+    "email": "Email address",
+    "phone": "Phone number",
+    "message": "Message",
+    "messagePlaceholder": "Write your message here…",
+    "phoneTitle": "Format: +30 210 0000000",
+    "interestHeading": "Area of interest",
+    "interestHint": "Select the type of service you are interested in",
+    "interestLegend": "What are you interested in?",
+    "quoteHint": "Briefly describe your project so we can provide an accurate quotation.",
+    "investorHeading": "Investment Programme",
+    "investorHint": "Select the investment programme you are interested in",
+    "acceptHeading": "Consent",
+    "acceptBody": "I accept the terms of use and privacy policy of Filidis Group.",
+    "acceptCheckboxBefore": "I have read and accept the",
+    "termsLink": "Terms of Use",
+    "acceptRequired": "Acceptance of terms is required",
+    "submit": "Send",
+    "submitting": "Sending…",
+    "success": "Your message has been sent successfully! We will get back to you shortly.",
+    "errSelectInterest": "Please select an area of interest.",
+    "errSelectProgram": "Please select an investment programme.",
+    "errSubmit": "An error occurred while submitting. Please try again.",
+    "errNetwork": "Network error. Please check your connection and try again."
+  },
+  "contactInterests": {
+    "prosfora": "Request a Quote",
+    "spitiou": "Home Renovation",
+    "mpaniou": "Bathroom Renovation",
+    "kouzinas": "Kitchen Renovation",
+    "ependytika": "Investment Programmes"
+  },
+  "investorPrograms": {
+    "goldenVisa": {
+      "title": "Golden Visa",
+      "description": "Obtain a Greek residence permit through a real estate investment of at least €250,000. Ideal for non-EU investors seeking access to the Schengen Area.",
+      "benefits": [
+        "Residence permit for you and your family",
+        "Freedom of movement throughout the Schengen Area",
+        "Option to lease the property and generate rental income"
+      ]
+    },
+    "buyRent": {
+      "title": "Buy & Rent",
+      "description": "Purchase a property in Athens and earn consistent rental yields. We handle full property management on your behalf.",
+      "benefits": [
+        "Steady passive income from rental returns",
+        "Full property management by Filidis Group",
+        "Capital appreciation in dynamic Athens neighbourhoods"
+      ]
+    },
+    "flip": {
+      "title": "Buy, Renovate & Sell (Flip)",
+      "description": "Acquire a property, renovate it with our team and sell it at a profit. An ideal strategy for short-term returns in the Athens market.",
+      "benefits": [
+        "Attractive returns within a short timeframe",
+        "End-to-end support from acquisition to sale",
+        "Leveraging Filidis Group's renovation expertise"
+      ]
+    }
+  },
+  "epikoinoniaPage": {
+    "metaTitle": "Contact | Filidis Group",
+    "metaDescription": "Contact Filidis Group for property sales, renovations or investment programmes in Athens.",
+    "heading": "Contact",
+    "heroCta": "Request a quote",
+    "formIntro": "Fill in the form and we will get back to you within 24 hours.",
+    "wizardPrompt": "Want a free project estimate?",
+    "wizardLink": "Start the estimate planner",
+    "infoStrip": {
+      "addressLabel": "Address",
+      "phoneLabel": "Phone",
+      "emailLabel": "Email",
+      "phoneAria": "Call us",
+      "emailAria": "Email us",
+      "address": "Digeni Griva 2, Agios Dimitrios 17342"
+    }
+  },
+  "ektimisiPage": {
+    "metaTitle": "Free project estimate | Filidis Group",
+    "metaDescription": "Describe your project in a few steps. Filidis Group will contact you with a price estimate by phone and email. No obligation.",
+    "heading": "Project estimate",
+    "tagline": "Let’s design your next project together.",
+    "intro": "Tell us a little about your space and we’ll get back to you promptly with a first estimate.",
+    "classicFormLink": "Prefer the classic contact form?",
+    "trust": {
+      "minutes": "Only 2 minutes to complete",
+      "freeEstimate": "Free estimate with no obligation",
+      "reply24h": "Reply within 24 hours from our team"
+    }
+  },
+  "projectWizard": {
+    "stepOf": "Step {current} of {total}",
+    "progressAria": "Form progress",
+    "back": "Previous",
+    "next": "Continue",
+    "submit": "Submit request",
+    "submitting": "Sending…",
+    "name": "Full name",
+    "email": "Email",
+    "phone": "Phone",
+    "phoneTitle": "Format: +30 210 0000000",
+    "note": "Note (optional)",
+    "notePlaceholder": "Anything important about your project…",
+    "acceptCheckboxBefore": "I have read and accept the",
+    "termsLink": "Terms of Use",
+    "areaOtherLabel": "Which area?",
+    "privacyNote": "Your details are secure and used only to contact you about your project.",
+    "submitInfoTitle": "What happens after you submit",
+    "submitInfoBody": "When you submit, we receive an email with all your answers. A price estimate for your project will be given by phone and email — not automatically on this website.",
+    "successTitle": "Thank you!",
+    "successBody": "Your request was sent successfully. We will contact you shortly by phone and email with a price estimate for your project.",
+    "nextStepsTitle": "Next steps",
+    "nextSteps": {
+      "1": "We will contact you by phone and email.",
+      "2": "You will receive a price estimate for the project you described.",
+      "3": "If needed, we schedule a free on-site survey.",
+      "4": "We start the project when you are ready."
+    },
+    "successContactPrompt": "For general questions,",
+    "successContactLink": "contact us here.",
+    "errSelectOption": "Please select an option to continue.",
+    "errIncomplete": "Complete all steps before submitting.",
+    "errAreaOther": "Please enter your area.",
+    "errContactRequired": "Please enter your name, phone and email.",
+    "errSubmit": "An error occurred while submitting. Please try again.",
+    "errNetwork": "Network error. Please check your connection and try again.",
+    "leftPanel": {
+      "tagline": "From the first idea to delivery.",
+      "pillars": "QUALITY  •  FUNCTION  •  VALUE",
+      "quote": "Every space has the potential to become something special."
+    },
+    "summary": {
+      "title": "Your project",
+      "show": "Show summary",
+      "hide": "Hide summary",
+      "timelinePrefix": "Start"
+    },
+    "steps": {
+      "1": {
+        "title": "What do you need?",
+        "hint": "Choose the service that best matches your project."
+      },
+      "2": {
+        "title": "Roughly how large is it?",
+        "hint": "An approximate area for the work."
+      },
+      "3": {
+        "title": "When would you like to start?",
+        "hint": "No commitment — it helps us plan."
+      },
+      "4": {
+        "title": "Do you have plans or photos?",
+        "hint": "If you do, we can request them after we speak."
+      },
+      "5": {
+        "title": "What is your budget?",
+        "hint": "So we can suggest realistic options for you."
+      },
+      "6": {
+        "title": "Project area",
+        "hint": "We serve Athens, the Athens area, and Piraeus."
+      },
+      "7": {
+        "title": "Where can we reach you?",
+        "hint": "We have your project details — leave your contact info and we’ll get in touch."
+      }
+    },
+    "services": {
+      "anakainisi": "Home renovation",
+      "kouzina": "Kitchen renovation",
+      "mpaniou": "Bathroom renovation",
+      "epaggelmatikos": "Commercial space renovation",
+      "airbnb": "Airbnb renovation",
+      "alla": "Other"
+    },
+    "serviceDescriptions": {
+      "anakainisi": "A full upgrade of your space",
+      "kouzina": "Functional & modern kitchen",
+      "mpaniou": "Comfortable and refreshed",
+      "epaggelmatikos": "Shop, office or commercial space",
+      "airbnb": "Ready for short-term rental",
+      "alla": "Tell us what you have in mind"
+    },
+    "spaces": {
+      "diamerisma": "Apartment",
+      "monokatoikia": "House",
+      "katastima": "Shop",
+      "grafeio": "Office",
+      "xenodocheio": "Hotel"
+    },
+    "sizes": {
+      "to50": "Up to 50 m²",
+      "50to100": "50–100 m²",
+      "100to200": "100–200 m²",
+      "200plus": "200+ m²"
+    },
+    "timelines": {
+      "immediate": "As soon as possible",
+      "thisMonth": "Within the month",
+      "twoToThreeMonths": "In 2–3 months",
+      "exploring": "Just exploring"
+    },
+    "photos": {
+      "yes": "Yes, I have them",
+      "no": "No",
+      "later": "I will send them later"
+    },
+    "budgets": {
+      "under2k": "Under €5,000",
+      "2to5k": "€5,000–10,000",
+      "5to10k": "€10,000–20,000",
+      "10kPlus": "€20,000+"
+    },
+    "areas": {
+      "athina": "Athens",
+      "periohes_athinas": "Athens area",
+      "peiraias": "Piraeus",
+      "other": "Other"
+    }
+  },
+  "notFound": {
+    "metaTitle": "Page not found | Filidis Group",
+    "metaDescription": "The page you are looking for does not exist. Return to the Filidis Group homepage.",
+    "errorCode": "404",
+    "heading": "Page not found",
+    "description": "The page you are looking for does not exist or has been moved. Please check the address and try again.",
+    "ctaHome": "Homepage",
+    "ctaContact": "Contact",
+    "quickLinksEyebrow": "Useful Links",
+    "quickLinksTitle": "Where would you like to go?"
+  },
+  "etaireia": {
+    "metaTitle": "Our Company | Filidis Group",
+    "metaDescription": "Learn about Filidis Group — a construction and real estate investment company based in Athens with decades of industry experience.",
+    "heading": "Our Company",
+    "about": {
+      "title": "Who we are",
+      "paragraphs": [
+        "Filidis Group is an established construction and real estate investment company headquartered in Athens. We have been active in the property sector for decades, having completed hundreds of projects across the greater Attica region.",
+        "The company was founded with the purpose of delivering comprehensive real estate services that address every client need: from property search and acquisition, through to renovation, construction, and ultimate sale or rental.",
+        "Our team comprises civil engineers, architects, licensed estate agents and investment advisers, all committed to the highest standards of quality and exceptional client service.",
+        "Today, Filidis Group stands as one of the most trusted property companies in Athens, with a strong portfolio of completed projects and a growing base of satisfied clients from Greece and abroad."
+      ],
+      "imageAlt": "Filidis Group team in a professional environment"
+    },
+    "philosophy": {
+      "title": "Our Philosophy",
+      "paragraphs": [
+        "We believe that every property holds latent value waiting to be realised. Our mission is to unlock that value through professional management, innovative design and meticulous construction.",
+        "Transparency and trust are the cornerstones of our relationship with every client. We communicate at every stage, honour our commitments and deliver on time.",
+        "At Filidis Group, we do not merely work with buildings — we shape spaces where people live, work and invest. That responsibility informs every decision we make."
+      ],
+      "imageAlt": "Interior of a renovated property by Filidis Group"
+    }
+  },
+  "ependytika": {
+    "metaTitle": "Real Estate Investment Programmes Athens | Filidis Group",
+    "metaDescription": "Discover Filidis Group's investment programmes: Golden Visa, buy-to-rent and property flipping in Athens.",
+    "eyebrow": "Real Estate Investments",
+    "heading": "Investment Programmes",
+    "subtitle": "Filidis Group offers tailored investment solutions for individuals and companies seeking to invest in the Greek real estate market.",
+    "services": {
+      "title": "Investment Management Services",
+      "items": [
+        "Market analysis and identification of investment opportunities",
+        "Legal and tax support for property acquisition",
+        "Renovation and construction management",
+        "Rental and short-term letting management",
+        "Sales strategy to maximise returns"
+      ],
+      "imageAlt": "Real estate investment portfolio Athens",
+      "imageCaption": "High-yield properties in the greater Attica region"
+    },
+    "strategies": {
+      "title": "Investment Strategies",
+      "subtitle": "Choose the investment strategy that best matches your goals",
+      "programCta": "Learn more"
+    },
+    "closing": {
+      "paragraphs": [
+        "The Greek real estate market is on an upward trajectory, with increasing demand from both domestic and international investors. Athens, in particular, presents outstanding yield opportunities.",
+        "Filidis Group possesses in-depth knowledge of the local market and a strong network of partners, allowing us to identify and capitalise on opportunities not readily accessible to the general public.",
+        "Contact us today for a personalised investment consultation and discover how to leverage the momentum of the Athens property market."
+      ]
+    },
+    "cta": {
+      "title": "Start Your Investment",
+      "subtitle": "Contact our team for a personalised investment consultation.",
+      "button": "Contact us"
+    }
+  },
+  "legal": {
+    "terms": {
+      "metaTitle": "Terms of Use | Filidis Group",
+      "metaDescription": "Read the terms of use for the Filidis Group website.",
+      "heading": "Terms of Use",
+      "paragraphs": [
+        "Access to and use of this website is subject to the terms set out below. Continued use of the website constitutes acceptance of these terms.",
+        "All content on this website (text, photographs, graphics) is protected by applicable intellectual property law. Reproduction or use without the prior written consent of Filidis Group is strictly prohibited.",
+        "Filidis Group makes every effort to ensure the accuracy of the information published on this website; however, it accepts no liability for any errors, omissions or changes in property prices that may be contained herein.",
+        "Any dispute relating to this website shall be subject to the exclusive jurisdiction of the courts of Athens and governed by Greek law."
+      ],
+      "disclaimer": "This is an English translation provided for convenience only. In the event of any inconsistency or ambiguity, the Greek version of these Terms of Use shall prevail and be deemed authoritative."
+    },
+    "privacy": {
+      "metaTitle": "Privacy Policy | Filidis Group",
+      "metaDescription": "Read the Filidis Group privacy policy on the collection and processing of personal data.",
+      "heading": "Privacy Policy",
+      "paragraphs": [
+        "Filidis Group is committed to protecting users' personal data in accordance with the General Data Protection Regulation (GDPR) and applicable Greek law.",
+        "We collect only the data necessary to provide our services (full name, email address, telephone number) and do not transfer it to third parties without your express consent, except where required by law."
+      ],
+      "cookiesHeading": "Cookies",
+      "cookiesParagraphs": [
+        "This website uses cookies to enhance the browsing experience, analyse traffic and target advertising.",
+        "To measure our advertising on Facebook and Instagram we use the Meta Pixel provided by Meta Platforms Ireland Ltd. The Meta Pixel is only activated if you accept cookies.",
+        "If you have accepted cookies and submit a contact or estimate form, we share your email, phone number and name with Meta in hashed (encrypted) form via the Conversions API, together with technical data (IP address, browser), solely to measure the effectiveness of our advertising. The legal basis is your consent, which you may withdraw at any time.",
+        "Analytics cookies help us understand how the website is used and improve it over time. No personally identifiable information is stored through these cookies.",
+        "You may accept or decline the use of cookies via the banner displayed on your first visit. You may also change your cookie preferences at any time through your browser settings."
+      ],
+      "googlePrivacyLinkLabel": "Google Privacy Policy",
+      "disclaimer": "This is an English translation provided for convenience only. In the event of any inconsistency or ambiguity, the Greek version of this Privacy Policy shall prevail and be deemed authoritative."
+    }
+  },
+  "ergaPage": {
+    "metaTitle": "Projects | Filidis Group",
+    "metaDescription": "View completed renovation and construction projects by Filidis Group in Athens, Piraeus and Glyfada.",
+    "heading": "Our Projects",
+    "intro": [
+      "At Filidis Group, each project represents our commitment to outstanding quality, respect for the client and professional excellence.",
+      "From small apartment renovations to large-scale construction, every project is completed with the same meticulous attention to detail.",
+      "Below you will find a curated selection from our portfolio."
+    ],
+    "completedHeading": "Completed Projects",
+    "upcomingHeading": "Coming Soon",
+    "seeAllCompleted": "View all completed projects",
+    "seeAllUpcoming": "View all coming soon properties"
+  },
+  "anakainiseis": {
+    "spitiou": {
+      "metaTitle": "Home Renovation | Filidis Group",
+      "metaDescription": "Filidis Group undertakes full residential renovations in Athens — contemporary design, quality delivery and projects that transform your space.",
+      "heading": "Home Renovation",
+      "subtitle": "We transform existing homes into modern, functional and refined spaces — from the first conversation through to handover.",
+      "heroImageAlt": "Residential interior after renovation — Filidis Group",
+      "heroCta": "Request a quote",
+      "introVideo": {
+        "ariaLabel": "Home renovation — Filidis Group",
+        "unmute": "Unmute video",
+        "mute": "Mute video"
+      },
+      "values": {
+        "items": [
+          {
+            "title": "Contemporary design",
+            "text": "Functional layouts and aesthetics that elevate everyday living in your home."
+          },
+          {
+            "title": "End-to-end delivery",
+            "text": "From study to finishes — we coordinate every trade into one coherent project."
+          },
+          {
+            "title": "Quality & reliability",
+            "text": "Careful material selection, clear communication and schedules we stand by."
+          },
+          {
+            "title": "Experienced team",
+            "text": "Engineers, architects and craftsmen with years of residential renovation expertise."
+          }
+        ]
+      },
+      "projects": {
+        "eyebrow": "Our projects",
+        "title": "Home renovations",
+        "seeAll": "See all projects"
+      },
+      "process": {
+        "eyebrow": "Our process",
+        "title": "From idea to reality",
+        "steps": [
+          {
+            "title": "Discussion & needs assessment",
+            "text": "We listen to your goals, assess the space and define priorities and budget."
+          },
+          {
+            "title": "Design & study",
+            "text": "We propose layout solutions, materials and technical interventions with a clear outcome in mind."
+          },
+          {
+            "title": "Project execution",
+            "text": "We carry out the works with coordinated crews, quality control and regular updates."
+          },
+          {
+            "title": "Handover",
+            "text": "We deliver a space ready for use, with attention to detail and a clean finish."
+          }
+        ]
+      },
+      "finalCta": {
+        "title": "Ready to give your home a new life?",
+        "text": "Contact us to discuss your space and the solution that fits your needs.",
+        "button": "Contact us",
+        "imageAlt": "Contemporary residential interior after renovation"
+      },
+      "caseStudy": {
+        "eyebrow": "Real Results",
+        "title": "Full Apartment Renovation, 123 m²",
+        "locationLine": "Area: Athens, Kato Glyfada",
+        "specs": {
+          "project": "Home Renovation",
+          "size": "123 m²",
+          "propertyType": "Apartment",
+          "floor": "2",
+          "yearBuilt": "2006",
+          "area": "Athens, Kato Glyfada"
+        },
+        "descriptionTitle": "Project Description",
+        "paragraphs": [
+          "In the heart of Glyfada, fully renovated with premium materials and contemporary aesthetics. The property features three spacious bedrooms, two elegant bathrooms, and an impressive large living room that offers comfort and an ideal space for entertaining.",
+          "Large balcony doors flood the interiors with natural light, while the generous balconies make a perfect spot to unwind. The renovation was carried out with attention to detail, combining functionality and refined design.",
+          "A property that brings together luxury, comfort and a privileged location — close to shopping, the sea and all modern amenities."
+        ],
+        "videoCaption": "Video from the project",
+        "videoAria": "Video from the Glyfada renovation"
+      }
+    },
+    "kouzinas": {
+      "metaTitle": "Kitchen Renovation Athens | Filidis Group",
+      "metaDescription": "Contemporary kitchen renovation in Athens. Filidis Group designs and builds kitchens combining high aesthetics and functionality.",
+      "heading": "Kitchen Renovation",
+      "subtitle": "The heart of your home, renewed",
+      "heroImageAlt": "Modern kitchen — representative renovation image",
+      "heroCta": "Request a quote",
+      "introParagraphs": [
+        "The kitchen is where daily home life revolves. A good renovation combines ergonomics, durable materials and an aesthetic that suits you.",
+        "We design and deliver end-to-end solutions — from first idea to handover — with a clear schedule and a transparent view of the outcome."
+      ],
+      "whyChoose": {
+        "title": "Why choose us",
+        "subtitle": "Concise, with clear criteria — without empty promises.",
+        "items": [
+          {
+            "title": "Experience",
+            "text": "Years of hands-on practice in residential and kitchen renovations, with organised scheduling."
+          },
+          {
+            "title": "Reliability",
+            "text": "Consistent communication and tradesmen coordination so the project moves forward without unnecessary delays."
+          },
+          {
+            "title": "Quality",
+            "text": "Careful material selection and precise installation for a result that stands up to daily use."
+          },
+          {
+            "title": "Value",
+            "text": "Solutions tailored to your budget, with a clear priority on the functionality of the space."
+          }
+        ]
+      },
+      "videos": {
+        "title": "Kitchen renovation projects",
+        "subtitle": "Representative areas from completed renovations. Press play to see the space in action.",
+        "cardLabel": "Kitchen renovation",
+        "ariaTemplate": "Kitchen renovation video — {title}",
+        "items": [
+          {
+            "title": "Moschato"
+          },
+          {
+            "title": "Nikaia"
+          },
+          {
+            "title": "Piraeus I"
+          },
+          {
+            "title": "Piraeus II"
+          }
+        ]
+      },
+      "cta": {
+        "eyebrow": "NEXT STEP",
+        "text": "Would you like a quote or an on-site appointment?"
+      }
+    },
+    "mpaniou": {
+      "metaTitle": "Bathroom Renovation Athens | Filidis Group",
+      "metaDescription": "Bathroom renovation in Athens by Filidis Group. We transform your bathroom into a contemporary space for relaxation.",
+      "heading": "Bathroom Renovation",
+      "subtitle": "Functional, clean aesthetics, ready for daily use",
+      "heroImageAlt": "Modern bathroom — representative renovation image",
+      "heroCta": "Request a quote",
+      "introTitle": "A bathroom that works for you",
+      "introParagraphs": [
+        "The bathroom is an everyday space — it must be dry, easy to maintain and beautiful. We undertake complete bathroom renovations in apartments, from demolition to handover.",
+        "We coordinate plumbing, waterproofing, tiling and fixture installation so the result is functional and built to last."
+      ],
+      "whyChoose": {
+        "title": "Why choose us",
+        "subtitle": "We focus on correct execution and a realistic timeline.",
+        "items": [
+          {
+            "title": "Waterproofing & detail",
+            "text": "Proper membrane layers and waterproofing before tiling — the essential prerequisite for a trouble-free bathroom."
+          },
+          {
+            "title": "Materials & layout",
+            "text": "Selection of tiles, basin, shower or enclosure guided by the space and how you use it."
+          },
+          {
+            "title": "Project coordination",
+            "text": "Plumbers, tilers and electricians on a shared schedule — less hassle for you."
+          },
+          {
+            "title": "Results worth showing",
+            "text": "Below you will find representative videos of completed bathrooms in apartments we have undertaken."
+          }
+        ]
+      },
+      "videos": {
+        "title": "Results from apartments",
+        "subtitle": "Representative videos of bathroom renovations in apartments — press play to see the space.",
+        "cardLabel": "Bathroom renovation",
+        "note": "Apartment",
+        "ariaTemplate": "Bathroom renovation video — {title}",
+        "items": [
+          {
+            "title": "Kaminia"
+          },
+          {
+            "title": "Nikaia"
+          },
+          {
+            "title": "Piraeus"
+          },
+          {
+            "title": "Piraeus II"
+          }
+        ]
+      },
+      "cta": {
+        "eyebrow": "NEXT STEP",
+        "text": "Request a visit and assessment for your bathroom"
+      },
+      "beforeAfter": {
+        "eyebrow": "Before & After · Real project",
+        "title": "4 sq.m. bathroom in Aigaleo",
+        "text": "Drag the handle to see how we found the bathroom and how we handed it over. Same room, same angle — the difference is our work.",
+        "points": [
+          "New plumbing and electrics",
+          "New wall and floor tiles",
+          "Glass shower enclosure and LED mirror",
+          "Wall-hung vanity and washing machine space"
+        ],
+        "projectLink": "See the full project",
+        "beforeAlt": "Bathroom in Aigaleo before renovation",
+        "afterAlt": "Bathroom in Aigaleo after renovation",
+        "beforeLabel": "Before",
+        "afterLabel": "After",
+        "dragHint": "← Drag to compare →",
+        "sliderLabel": "Before and after comparison"
+      }
+    },
+    "airbnb": {
+      "metaTitle": "Airbnb Renovation Athens | Filidis Group",
+      "metaDescription": "Increase your Airbnb revenue with a professional renovation. Filidis Group creates high-standard hospitality spaces.",
+      "heading": "Airbnb Renovation",
+      "subtitle": "Ready to rent — photogenic, durable, functional",
+      "heroImageAlt": "Nikaia Loft — living room and staircase",
+      "heroCta": "Request a quote",
+      "introTitle": "Renovation for short-term rental",
+      "introParagraphs": [
+        "An Airbnb apartment must impress in photographs and withstand frequent use. We design renovations with an emphasis on functionality, easy maintenance and a consistent aesthetic throughout all spaces.",
+        "We handle full or partial upgrades — from kitchen and bathroom to flooring, lighting and furnishings — aiming for fast delivery and a rental-ready result."
+      ],
+      "whyChoose": {
+        "title": "Why choose us",
+        "subtitle": "We focus on the result that looks great online and holds up in practice.",
+        "items": [
+          {
+            "title": "Photogenic aesthetics",
+            "text": "Choice of colours, lighting and décor that showcase the space in photos and reviews."
+          },
+          {
+            "title": "Durable materials",
+            "text": "Materials and finishes that withstand frequent use by guests, without constant maintenance."
+          },
+          {
+            "title": "Fast delivery",
+            "text": "Organised schedule so the property reaches the market as quickly as possible."
+          },
+          {
+            "title": "Turnkey solution",
+            "text": "Coordination of all trades — electrical, plumbing, tiling, furnishing — in one unified project."
+          }
+        ]
+      },
+      "gallery": {
+        "title": "Representative project",
+        "subtitle": "Nikaia, Loft 55 sq.m. — renovation ready for short-term rental",
+        "viewProject": "View the project",
+        "photos": [
+          {
+            "alt": "Nikaia Loft — living room and staircase"
+          },
+          {
+            "alt": "Nikaia Loft — staircase with LED lighting"
+          },
+          {
+            "alt": "Nikaia Loft — living area"
+          },
+          {
+            "alt": "Nikaia Loft — entrance and window"
+          },
+          {
+            "alt": "Nikaia Loft — bathroom"
+          },
+          {
+            "alt": "Nikaia Loft — staircase and TV"
+          },
+          {
+            "alt": "Nikaia Loft — mezzanine bedroom"
+          },
+          {
+            "alt": "Nikaia Loft — mezzanine bed"
+          },
+          {
+            "alt": "Nikaia Loft — view from the mezzanine"
+          }
+        ]
+      },
+      "cta": {
+        "eyebrow": "NEXT STEP",
+        "text": "Let's discuss your property and the platform requirements"
+      }
+    },
+    "xenodocheiou": {
+      "metaTitle": "Hotel Renovation Athens | Filidis Group",
+      "metaDescription": "Professional hotel renovation in Athens. Upgrade your hotel with Filidis Group.",
+      "heading": "Hotel Renovation",
+      "subtitle": "Tourist accommodation upgrade — comfort, quality, consistency",
+      "heroImageAlt": "Large-scale completed project — Filidis Group Attica",
+      "heroCta": "Request a quote",
+      "introTitle": "Tourist accommodation renovation",
+      "introParagraphs": [
+        "Hotel renovation requires large-scale coordination, a unified aesthetic and materials that withstand continuous use. We undertake upgrades of guest rooms, lobbies, restaurants and common areas with the aim of maintaining the property's operation.",
+        "We plan work phases to minimise interruption to guest services, while ensuring modern standards, guest comfort and easy maintenance for staff."
+      ],
+      "whyChoose": {
+        "title": "Why choose us",
+        "subtitle": "We focus on the quality of the guest experience and the operational efficiency of the property.",
+        "items": [
+          {
+            "title": "Large scale",
+            "text": "Experience in multi-room and common-area projects with coordinated scheduling."
+          },
+          {
+            "title": "Unified aesthetic",
+            "text": "Consistent design throughout all spaces — from guest rooms to common areas."
+          },
+          {
+            "title": "Durability & maintenance",
+            "text": "Material selection that withstands continuous use and supports smooth daily operations."
+          },
+          {
+            "title": "Minimal disruption",
+            "text": "Phase-by-phase work organisation so the property remains operational during renovation."
+          }
+        ]
+      },
+      "cta": {
+        "eyebrow": "NEXT STEP",
+        "text": "Let's discuss your property's needs and timeline"
+      }
+    },
+    "epaggelmatikou": {
+      "metaTitle": "Commercial Space Renovation Athens | Filidis Group",
+      "metaDescription": "Renovation of offices, retail units and commercial spaces in Athens. Filidis Group.",
+      "heading": "Commercial Space Renovation",
+      "subtitle": "Clinics, offices, retail — ready to operate",
+      "heroImageAlt": "Commercial space — representative renovation image",
+      "heroCta": "Request a quote",
+      "introTitle": "Commercial spaces that impress",
+      "introParagraphs": [
+        "A commercial space must reflect the identity of the business and function effectively for both clients and staff. We undertake renovations of clinics, offices, retail units and other commercial premises.",
+        "We design around visitor flow, the sector's technical requirements and safety specifications, coordinating all trades for a result that is ready to operate."
+      ],
+      "whyChoose": {
+        "title": "Why choose us",
+        "subtitle": "We focus on functionality, compliance and execution quality.",
+        "items": [
+          {
+            "title": "Space specialisation",
+            "text": "Design tailored to the business type — clinic, office, retail unit or any other commercial space."
+          },
+          {
+            "title": "Specifications & regulations",
+            "text": "Compliance with technical requirements, accessibility standards and sector-specific regulations."
+          },
+          {
+            "title": "Functional layout",
+            "text": "Space organisation for efficient workflow, client reception and day-to-day operations."
+          },
+          {
+            "title": "Complete execution",
+            "text": "From strip-out to handover — electrical, plumbing, flooring, lighting and finishes."
+          }
+        ]
+      },
+      "clinicShowcase": {
+        "heading": "Representative project",
+        "description": "Káto Glyfáda · Dental clinic 320 sq.m. — complete renovation of a healthcare commercial space."
+      },
+      "promytheosShowcase": {
+        "heading": "Psychology clinic, Promytheos",
+        "description": "Glyfada · 49 sq.m. — completed healthcare commercial renovation with before and after.",
+        "beforeLabel": "Before",
+        "afterLabel": "After",
+        "cta": "View the project"
+      },
+      "cta": {
+        "eyebrow": "NEXT STEP",
+        "text": "Let's discuss your commercial space and its requirements"
+      }
+    }
+  },
+  "projects": {
+    "nikaia": {
+      "metaTitle": "Nikaia, Loft 55 sq.m. | Filidis Group",
+      "metaDescription": "Loft 55 sq.m. in Nikaia — complete renovation to the highest standards. Photos, location and project details from Filidis Group.",
+      "title": "Nikaia Loft 55 sq.m.",
+      "slug": "nikaia-loft-55",
+      "location": "Nikaia, Athens",
+      "area": "55 sq.m.",
+      "status": "Completed",
+      "type": "Residential – Renovation",
+      "year": "2024",
+      "description": "Full renovation of a 55 sq.m. loft apartment in Nikaia. The project involved complete strip-out, new masonry works, a contemporary open-plan kitchen, a refurbished bathroom with rain shower, industrial design elements (exposed concrete and metal) and a full electrical and plumbing installation.",
+      "highlights": [
+        "Open-plan living area of 35 sq.m.",
+        "Industrial design with exposed concrete finish",
+        "Energy-efficient double-glazed windows",
+        "Complete electrical system upgrade"
+      ],
+      "imageAlt": "Renovated Nikaia Loft – Filidis Group",
+      "heading": "Nikaia, Loft 55 sq.m.",
+      "subtitle": "Nikaia, Attica",
+      "heroImageAlt": "Loft interior in Nikaia with staircase, mezzanine and marble-effect floor",
+      "specProjectValue": "Residential renovation",
+      "specSizeValue": "55 sq.m.",
+      "specPropertyTypeValue": "Loft",
+      "specAreaValue": "Nikaia",
+      "paragraphs": [
+        "We present a complete loft conversion project of 55 sq.m. in Nikaia, featuring an open-plan layout, double-height central living space and a mezzanine level. The design follows a clean, contemporary direction: white walls, strong black metal details on the staircase and railings, and large-format tiles with a marble texture.",
+        "LED strip lighting and recessed spotlights enhance the sense of height, while wooden cladding on the stair treads adds warmth. The space unites everyday functionality with high-specification aesthetics, perfectly suited to urban living close to Piraeus and central Athens."
+      ],
+      "bulletPoints": [
+        "Approx. 55 sq.m., open-plan layout with sleeping area on the mezzanine",
+        "Staircase with metal and wood, integrated lighting",
+        "Large-format floor tiles, white kitchen and white surfaces"
+      ],
+      "galleryAlts": [
+        "Nikaia Loft 55 sq.m. — main photo",
+        "Nikaia Loft 55 sq.m. — photo 1",
+        "Nikaia Loft 55 sq.m. — photo 2",
+        "Nikaia Loft 55 sq.m. — photo 3",
+        "Nikaia Loft 55 sq.m. — photo 4",
+        "Nikaia Loft 55 sq.m. — photo 5",
+        "Nikaia Loft 55 sq.m. — photo 6",
+        "Nikaia Loft 55 sq.m. — photo 7",
+        "Nikaia Loft 55 sq.m. — photo 8",
+        "Nikaia Loft 55 sq.m. — photo 9",
+        "Nikaia Loft 55 sq.m. — photo 10",
+        "Nikaia Loft 55 sq.m. — photo 11",
+        "Nikaia Loft 55 sq.m. — photo 12",
+        "Nikaia Loft 55 sq.m. — photo 13",
+        "Nikaia Loft 55 sq.m. — photo 14",
+        "Nikaia Loft 55 sq.m. — photo 15",
+        "Nikaia Loft 55 sq.m. — photo 16",
+        "Nikaia Loft 55 sq.m. — photo 17",
+        "Nikaia Loft 55 sq.m. — photo 18",
+        "Nikaia Loft 55 sq.m. — photo 19",
+        "Nikaia Loft 55 sq.m. — photo 20",
+        "Nikaia Loft 55 sq.m. — photo 21",
+        "Nikaia Loft 55 sq.m. — photo 22",
+        "Nikaia Loft 55 sq.m. — photo 23"
+      ],
+      "mapIframeTitle": "Nikaia, Attica — project area"
+    },
+    "glyfada": {
+      "metaTitle": "Full dental clinic renovation — Kato Glyfada (320 sq.m.) | Filidis Group",
+      "metaDescription": "Full renovation of a 320 sq.m. dental clinic in Kato Glyfada: modern healthcare standards, LED lighting, functional layout. Project video by Filidis Group.",
+      "title": "Glyfada – Dental Clinic",
+      "slug": "glyfada-odontiatriki",
+      "location": "Glyfada, Athens",
+      "area": "320 sq.m.",
+      "status": "Completed",
+      "type": "Commercial Space",
+      "year": "2024",
+      "description": "Full renovation of a 320 sq.m. dental clinic on the 2nd floor in Kato Glyfada. The project included full architectural design, latest-generation dental equipment, specialist LED clinical lighting, high-quality bespoke cabinetry and a complete MEP installation.",
+      "highlights": [
+        "Specialist design for medical use",
+        "High-quality clinical examination lighting",
+        "Anti-bacterial surface finishes",
+        "Four-zone air conditioning system"
+      ],
+      "imageAlt": "Dental clinic in Glyfada – renovation by Filidis Group",
+      "heading": "Full dental clinic renovation — 320 sq.m.",
+      "subtitle": "Kato Glyfada · Commercial space renovation",
+      "heroImageAlt": "Dental clinic in Kato Glyfada — main project image",
+      "specAreaValue": "Kato Glyfada",
+      "specProjectValue": "Commercial space renovation",
+      "specSizeValue": "320 sq.m.",
+      "specPropertyTypeValue": "Dental clinic",
+      "specFloorValue": "2nd floor",
+      "specYearBuiltValue": "2006",
+      "paragraphs": [
+        "In the prestigious Kato Glyfada area, a state-of-the-art dental clinic of 320 sq.m. is presented — the result of a full renovation with emphasis on technology, functionality and high-end aesthetics.",
+        "The clinic occupies the 2nd floor of a building constructed in 2006 and has been designed to the most advanced standards for professional healthcare premises. The impressive latest-generation LED lighting system creates a bright and welcoming environment, enhancing both the patient experience and the efficiency of the medical team.",
+        "The space is equipped with the latest-generation dental chairs offering maximum ergonomics and comfort, while the high-quality, beautifully designed cabinetry ensures abundant storage and impeccable organisation. The clinic's layout supports a smooth workflow, making it the ideal setting for a modern, fully equipped dental centre.",
+        "This is a professional space that combines innovation, elegance and functionality in one of the most rapidly developing areas of the southern suburbs — an outstanding choice for healthcare professionals."
+      ],
+      "mapIframeTitle": "Kato Glyfada, Attica – project area"
+    },
+    "kamina": {
+      "metaTitle": "Full apartment renovation — Piraeus, Kaminia (50 sq.m.) | Filidis Group",
+      "metaDescription": "Full renovation of a 50 sq.m. apartment in Kaminia, Piraeus: open-plan kitchen and living area, premium finishes, bedroom and bathroom. Project photography.",
+      "title": "Piraeus Kaminia – Thiras 50 sq.m.",
+      "slug": "peiraeas-kamina-thiras-45",
+      "location": "Kaminia, Piraeus",
+      "area": "50 sq.m.",
+      "status": "Completed",
+      "type": "Residential – Renovation",
+      "year": "2023",
+      "description": "Complete renovation of a 50 sq.m. second-floor apartment in Kaminia, Piraeus, on Thiras Street. New internal layout, window replacement, contemporary kitchen, full bathroom refurbishment and new flooring throughout.",
+      "highlights": [
+        "New electrical and plumbing installation",
+        "Contemporary open-plan kitchen",
+        "Energy-efficient windows",
+        "Bathroom renovation with walk-in shower"
+      ],
+      "imageAlt": "Residential renovation Kaminia Piraeus – Filidis Group",
+      "heading": "Full apartment renovation — 50 sq.m.",
+      "subtitle": "Piraeus, Kaminia, Thiras · Residential renovation",
+      "heroImageAlt": "Piraeus, Kaminia, Thiras — 50 sq.m. apartment, main kitchen view",
+      "specAreaValue": "Piraeus, Kaminia",
+      "specProjectValue": "Residential renovation",
+      "specSizeValue": "50 sq.m.",
+      "specPropertyTypeValue": "Apartment",
+      "specFloorValue": "2nd floor",
+      "specYearBuiltValue": "1975",
+      "paragraphs": [
+        "In the Kaminia neighbourhood of Piraeus, a superb 50 sq.m. second-floor apartment has undergone a full renovation with emphasis on luxury, aesthetics and functionality. The property, built in 1975, combines contemporary design with high-quality materials, creating an exceptionally elegant living space.",
+        "The heart of the home is the impressive open-plan kitchen and living area, featuring a stylish island that serves both as a preparation space and a gathering point for meals and entertaining. The premium furnishings, combined with meticulous details and atmospheric lighting, convey a sense of refined taste and comfort.",
+        "The apartment includes a comfortable bedroom ideal for rest, as well as a beautifully appointed bathroom with a contemporary design and quality materials that exude elegance and luxury.",
+        "The entire renovation has been carried out with exceptional care, making the property immediately ready for occupancy. It is an ideal choice for owner-occupation or investment, thanks to its prime location close to shops, transport links and all essential amenities.",
+        "A unique property combining contemporary aesthetics, functionality and luxury in one of the most vibrant neighbourhoods of Piraeus."
+      ],
+      "galleryAlts": [
+        "Piraeus, Kaminia, Thiras — 50 sq.m. apartment, main project photo",
+        "Piraeus, Kaminia, Thiras — 50 sq.m. apartment, photo 1",
+        "Piraeus, Kaminia, Thiras — 50 sq.m. apartment, photo 2",
+        "Piraeus, Kaminia, Thiras — 50 sq.m. apartment, photo 3",
+        "Piraeus, Kaminia, Thiras — 50 sq.m. apartment, photo 4",
+        "Piraeus, Kaminia, Thiras — 50 sq.m. apartment, photo 5",
+        "Piraeus, Kaminia, Thiras — 50 sq.m. apartment, photo 6",
+        "Piraeus, Kaminia, Thiras — 50 sq.m. apartment, photo 7",
+        "Piraeus, Kaminia, Thiras — 50 sq.m. apartment, photo 8",
+        "Piraeus, Kaminia, Thiras — 50 sq.m. apartment, photo 9",
+        "Piraeus, Kaminia, Thiras — 50 sq.m. apartment, photo 10"
+      ],
+      "mapIframeTitle": "Piraeus, Kaminia, Thiras – project area"
+    },
+    "androutsou": {
+      "metaTitle": "Full apartment renovation — Piraeus, Pasalimani (72 sq.m.) | Filidis Group",
+      "metaDescription": "Full 72 sq.m. renovation in Pasalimani: shop-to-home conversion, ground floor, open-plan living-kitchen, bedroom and office space. Project photography.",
+      "title": "Piraeus – Androutsou 72 sq.m.",
+      "slug": "peiraeas-odysea-androutsou-72",
+      "location": "Piraeus",
+      "area": "72 sq.m.",
+      "status": "Completed",
+      "type": "Residential – Renovation",
+      "year": "2023",
+      "description": "Full renovation of a 72 sq.m. apartment in Piraeus, Androutsou Street. Open-plan living and kitchen area, two bedrooms with fitted wardrobes, renovated bathroom, natural hardwood parquet throughout and a suspended ceiling with indirect lighting.",
+      "highlights": [
+        "Open-plan living-kitchen of 32 sq.m.",
+        "Two bedrooms with bespoke fitted wardrobes",
+        "Natural parquet flooring throughout",
+        "Suspended ceiling with indirect lighting"
+      ],
+      "imageAlt": "Apartment renovation Androutsou Piraeus – Filidis Group",
+      "heading": "Full apartment renovation — 72 sq.m.",
+      "subtitle": "Piraeus, Pasalimani, Odyssea Androutsou · Shop-to-home conversion",
+      "heroImageAlt": "Piraeus, Pasalimani, Odyssea Androutsou — 72 sq.m. apartment, main project view",
+      "specAreaValue": "Piraeus, Pasalimani",
+      "specProjectValue": "Shop-to-home conversion",
+      "specSizeValue": "72 sq.m.",
+      "specHousingTypeValue": "Apartment",
+      "specFloorValue": "Ground floor",
+      "specYearBuiltValue": "1975",
+      "paragraphs": [
+        "In the highly sought-after Pasalimani district of Piraeus, a ground-floor apartment of 72 sq.m. is available — the result of a full renovation and successful conversion of a former shop into a modern home.",
+        "The property, built in 1975, has been completely redesigned with emphasis on functionality and contemporary aesthetics. It features an impressively large open-plan living and kitchen area ideal for everyday life and entertaining, a generously proportioned bedroom offering comfort and tranquillity, and a separate large study — perfect for working from home or multiple uses.",
+        "The renovation showcases the space with clean, modern lines and quality materials, creating a home that combines comfort and style in one of the liveliest spots in Piraeus, within easy reach of the sea, shops and transport links."
+      ],
+      "galleryAlts": [
+        "Piraeus, Pasalimani, Odyssea Androutsou — 72 sq.m. apartment, main project photo",
+        "Piraeus, Pasalimani — 72 sq.m. apartment, photo 1",
+        "Piraeus, Pasalimani — 72 sq.m. apartment, photo 2",
+        "Piraeus, Pasalimani — 72 sq.m. apartment, photo 3",
+        "Piraeus, Pasalimani — 72 sq.m. apartment, photo 4",
+        "Piraeus, Pasalimani — 72 sq.m. apartment, photo 5",
+        "Piraeus, Pasalimani — 72 sq.m. apartment, photo 6",
+        "Piraeus, Pasalimani — 72 sq.m. apartment, photo 7",
+        "Piraeus, Pasalimani — 72 sq.m. apartment, photo 8",
+        "Piraeus, Pasalimani — 72 sq.m. apartment, photo 9",
+        "Piraeus, Pasalimani — 72 sq.m. apartment, photo 10",
+        "Piraeus, Pasalimani — 72 sq.m. apartment, photo 11",
+        "Piraeus, Pasalimani — 72 sq.m. apartment, photo 12",
+        "Piraeus, Pasalimani — 72 sq.m. apartment, photo 13",
+        "Piraeus, Pasalimani — 72 sq.m. apartment, photo 14",
+        "Piraeus, Pasalimani — 72 sq.m. apartment, photo 15",
+        "Piraeus, Pasalimani — 72 sq.m. apartment, photo 16"
+      ],
+      "mapIframeTitle": "Piraeus, Pasalimani – project area"
+    },
+    "kalithea": {
+      "metaTitle": "Full apartment renovation — Kallithea (81 sq.m.) | Filidis Group",
+      "metaDescription": "Full renovation of an 81 sq.m. apartment in Kallithea: shop-to-home conversion with two bedrooms and a modern open-plan living-kitchen. Project video.",
+      "title": "Kallithea – Irakleous 81 sq.m.",
+      "slug": "kallithea-irakleous-81",
+      "location": "Kallithea, Athens",
+      "area": "81 sq.m.",
+      "status": "Completed",
+      "type": "Residential – Renovation",
+      "year": "2024",
+      "description": "Comprehensive renovation of an 81 sq.m. apartment in Kallithea, Irakleous Street. The project covered full floor replacement, complete electrical and plumbing works, a new kitchen, two new bathrooms, plasterboard partitions, decoration and new window frames throughout.",
+      "highlights": [
+        "Three bedrooms with new flooring",
+        "Full electrical rewire",
+        "New kitchen with island",
+        "Two renovated bathrooms"
+      ],
+      "imageAlt": "Apartment renovation Kallithea – Filidis Group",
+      "heading": "Full Apartment Renovation — 81 sq.m.",
+      "subtitle": "Athens, Kallithea · Shop-to-home conversion",
+      "heroImageAlt": "Renovated apartment in Kallithea — main project image",
+      "specAreaValue": "Athens, Kallithea",
+      "specProjectValue": "Shop-to-home conversion",
+      "specSizeValue": "81 sq.m.",
+      "specPropertyTypeValue": "Apartment",
+      "specFloorValue": "Ground floor",
+      "specYearBuiltValue": "1981",
+      "paragraphs": [
+        "In a quiet corner of Kallithea, an 81 sq.m. apartment has been transformed with distinctive character from a former commercial space into a modern and functional home.",
+        "The property features two comfortable bedrooms, a stunning bathroom with contemporary aesthetics and high-quality materials, and a spacious open-plan living and kitchen area — the heart of the home — ideal for everyday living and entertaining.",
+        "The distinctive architecture of the space, combined with a contemporary layout, creates a unique result that stands out."
+      ],
+      "mapIframeTitle": "Kallithea, Attica – project area"
+    },
+    "akadimia": {
+      "metaTitle": "Full building renovation — Akadimia Platonos (1,200 sq.m.) | Filidis Group",
+      "metaDescription": "Conversion of a 1,200 sq.m. industrial building in Akadimia Platonos into a modern complex of 9 apartments with underground parking. High-spec investment project.",
+      "title": "Akadimia Platonos – 1,200 sq.m.",
+      "slug": "akadimia-platonos-1200",
+      "location": "Akadimia Platonos, Athens",
+      "area": "1,200 sq.m.",
+      "status": "Completed",
+      "type": "Construction Project",
+      "year": "2022",
+      "description": "Large-scale construction project of 1,200 sq.m. in Akadimia Platonos. Construction of a multi-storey residential building comprising 12 modern apartments, an underground parking facility, storage rooms and ground-floor commercial units.",
+      "highlights": [
+        "12 contemporary apartments ranging from 45 to 120 sq.m.",
+        "Energy efficiency class B+",
+        "Underground parking with 20 spaces",
+        "Rooftop garden with panoramic views"
+      ],
+      "imageAlt": "Construction project Akadimia Platonos – Filidis Group",
+      "heading": "Full building renovation — 1,200 sq.m.",
+      "subtitle": "Athens, Akadimia Platonos · Conversion of industrial space into apartments",
+      "heroImageAlt": "Full building renovation in Akadimia Platonos – main project view",
+      "specAreaValue": "Athens, Akadimia Platonos",
+      "specProjectValue": "Conversion of industrial space into apartments",
+      "specSizeValue": "1,200 sq.m.",
+      "specHousingTypeValue": "Apartments",
+      "specFloorsValue": "Underground parking, Ground, 1st, 2nd, 3rd, 4th, 5th",
+      "specYearBuiltValue": "1990",
+      "paragraphs": [
+        "In the up-and-coming neighbourhood of Akadimia Platonos, an ambitious full renovation project covering 1,200 sq.m. is under way, with the building currently undergoing complete reconstruction.",
+        "The project involves the conversion of a former industrial space (built in 1990) into a modern residential complex comprising a total of 9 self-contained apartments distributed from the ground floor to the 5th floor, with additional underground parking.",
+        "The project has been designed with contemporary architecture and functionality in mind. Each apartment will include its own parking space (9 spaces in total), a particularly valuable feature in this area. The full renovation encompasses the modernisation of all infrastructure and the creation of high-specification residences, making this an ideal choice for investors and owner-occupiers alike."
+      ],
+      "galleryAlts": [
+        "Akadimia Platonos, full building renovation 1,200 sq.m. — main photo",
+        "Akadimia Platonos — project photo 1",
+        "Akadimia Platonos — project photo 2",
+        "Akadimia Platonos — project photo 3",
+        "Akadimia Platonos — project photo 4",
+        "Akadimia Platonos — project photo 5",
+        "Akadimia Platonos — project photo 6",
+        "Akadimia Platonos — project photo 7",
+        "Akadimia Platonos — project photo 8",
+        "Akadimia Platonos — project photo 9",
+        "Akadimia Platonos — project photo 10",
+        "Akadimia Platonos — project photo 11"
+      ],
+      "mapIframeTitle": "Akadimia Platonos – project area"
+    },
+    "euripidou": {
+      "metaTitle": "Full apartment renovation — Palaio Faliro, Euripidou (85 sq.m.) | Filidis Group",
+      "metaDescription": "Full renovation of an 85 sq.m. apartment on Euripidou Street, Palaio Faliro: new plumbing and electrical systems, contemporary kitchen, laminate flooring. Project in progress.",
+      "title": "Palaio Faliro – Euripidou 85 sq.m.",
+      "slug": "palaio-faliro-euripidou-85",
+      "location": "Euripidou, Palaio Faliro",
+      "area": "85 sq.m.",
+      "status": "In progress",
+      "type": "Residential – Renovation",
+      "year": "1988",
+      "description": "Full renovation of an 85 sq.m. fourth-floor apartment on Euripidou Street, Palaio Faliro. New installations, contemporary kitchen, laminate flooring and modern bedroom wardrobes.",
+      "highlights": [
+        "Complete plumbing and electrical replacement",
+        "New contemporary kitchen with built-in cabinetry",
+        "Laminate flooring throughout",
+        "New bedroom wardrobes"
+      ],
+      "imageAlt": "Apartment renovation Euripidou Palaio Faliro – Filidis Group",
+      "heading": "Full apartment renovation — 85 sq.m.",
+      "subtitle": "Euripidou, Palaio Faliro · Apartment renovation",
+      "heroImageAlt": "Palaio Faliro, Euripidou — 85 sq.m. apartment, main project view",
+      "specAreaValue": "Euripidou, Palaio Faliro",
+      "specProjectValue": "Apartment renovation",
+      "specSizeValue": "85 sq.m.",
+      "specPropertyTypeValue": "Apartment",
+      "specFloorValue": "4th floor",
+      "specYearBuiltValue": "1988",
+      "paragraphs": [
+        "In Palaio Faliro, on the 4th floor, an apartment is being fully upgraded through a comprehensive renovation, with the aim of creating a modern, functional and exceptionally elegant living space.",
+        "The project includes complete replacement of the plumbing and electrical installations, ensuring modern infrastructure and greater safety for the new home.",
+        "The renovation places particular emphasis on aesthetics and detail. A brand-new contemporary kitchen will be installed, while custom built-in cabinets and joinery will create smart storage and a carefully finished result.",
+        "At the same time, all flooring will be replaced with laminate, adding warmth, uniformity and a modern character throughout. The existing bedroom wardrobes will be fully replaced with new, contemporary units designed to make the most of the available space.",
+        "This is an apartment being transformed from the ground up, combining modern installations, contemporary design, practicality and quality craftsmanship so that it can be delivered as a brand-new, move-in-ready home.",
+        "A complete renovation with attention to detail, in one of the most beautiful and sought-after destinations of the Southern Suburbs."
+      ],
+      "galleryAlts": [
+        "Palaio Faliro, Euripidou — 85 sq.m. apartment, main project photo",
+        "Palaio Faliro, Euripidou — 85 sq.m. apartment, main project photo",
+        "Palaio Faliro, Euripidou — 85 sq.m. apartment, photo 1",
+        "Palaio Faliro, Euripidou — 85 sq.m. apartment, photo 2",
+        "Palaio Faliro, Euripidou — 85 sq.m. apartment, photo 3",
+        "Palaio Faliro, Euripidou — 85 sq.m. apartment, photo 4",
+        "Palaio Faliro, Euripidou — 85 sq.m. apartment, photo 5",
+        "Palaio Faliro, Euripidou — 85 sq.m. apartment, photo 6",
+        "Palaio Faliro, Euripidou — 85 sq.m. apartment, photo 7",
+        "Palaio Faliro, Euripidou — 85 sq.m. apartment, photo 8",
+        "Palaio Faliro, Euripidou — 85 sq.m. apartment, photo 10",
+        "Palaio Faliro, Euripidou — 85 sq.m. apartment, photo 11",
+        "Palaio Faliro, Euripidou — 85 sq.m. apartment, photo 12",
+        "Palaio Faliro, Euripidou — 85 sq.m. apartment, photo 13",
+        "Palaio Faliro, Euripidou — 85 sq.m. apartment, photo 14"
+      ],
+      "mapIframeTitle": "Euripidou, Palaio Faliro – project area",
+      "bulletPoints": [
+        "Complete replacement of plumbing and electrical installations",
+        "New modern kitchen",
+        "Built-in cabinetry and joinery",
+        "New laminate flooring throughout",
+        "New bedroom wardrobes"
+      ]
+    },
+    "peukiKolokotroni": {
+      "metaTitle": "Full maisonette renovation — Peuki, Kolokotroni (90 sq.m.) · Before & After | Filidis Group",
+      "metaDescription": "Completed 90 sq.m. maisonette renovation in Peuki: new kitchen, bathroom with concealed LED lighting, lit staircase and new installations. See before and after photos.",
+      "title": "Peuki – Kolokotroni 90 sq.m.",
+      "slug": "peuki-kolokotroni-90",
+      "location": "Kolokotroni, Peuki",
+      "area": "90 sq.m.",
+      "status": "Completed",
+      "type": "Residential – Renovation",
+      "year": "1997",
+      "description": "Full renovation of a 90 sq.m. two-level maisonette in Peuki: a modern white-and-black kitchen, a marble-look bathroom with concealed LED lighting and an interior staircase with subtle lighting.",
+      "highlights": [
+        "Modern high-gloss white kitchen with black worktop and backsplash",
+        "Marble-look bathroom with concealed LED lighting",
+        "Interior staircase with subtle lighting",
+        "New electrical and plumbing installations"
+      ],
+      "imageAlt": "Maisonette renovation Kolokotroni Peuki – Filidis Group",
+      "heading": "Full maisonette renovation — 90 sq.m.",
+      "subtitle": "Athens, Peuki, Kolokotroni · Maisonette renovation",
+      "heroImageAlt": "Peuki, Kolokotroni — 90 sq.m. maisonette after renovation, living room and open-plan space",
+      "specAreaValue": "Athens, Peuki",
+      "specProjectValue": "Maisonette renovation",
+      "specSizeValue": "90 sq.m.",
+      "specPropertyTypeValue": "Maisonette",
+      "specFloorValue": "1st + 2nd floor",
+      "specYearBuiltValue": "1997",
+      "paragraphs": [
+        "In Peuki, Attica, we completed a distinctive full renovation of a 90 sq.m. maisonette, aiming to create a contemporary home that combines refined aesthetics, functionality and careful construction detail.",
+        "The home is laid out on two levels, with a smart separation between rest areas and everyday living spaces. The lower level houses two bedrooms and a fully renovated bathroom, while the upper level features an open-plan kitchen and living room designed with a contemporary architectural approach.",
+        "Special emphasis was placed on the kitchen, with modern high-gloss white cabinets, a black worktop and a striking black backsplash, creating an elegant contrast that defines the space. The design is completed by discreet ceiling lights and carefully considered details.",
+        "The bathroom is one of the highlights of the renovation, with large marble-look tiled surfaces, impressive concealed LED lighting, a modern vanity unit and a glass shower enclosure with a black metal frame and a large rain shower head.",
+        "The interior staircase also stands out, connecting the two levels harmoniously with a contemporary design and subtle lighting that highlights its architecture. Throughout the remaining spaces, clean lines, neutral tones and warm wooden elements create an atmosphere of calm and modern luxury.",
+        "The result is a completely renewed maisonette, where every space has been designed and finished with particular care, combining practicality with aesthetic excellence. One more full renovation that transformed a home into a modern, elegant and functional living space, with a focus on quality and detail."
+      ],
+      "galleryAlts": [
+        "Peuki, Kolokotroni — 90 sq.m. maisonette after renovation, living room and open-plan space (1)",
+        "Peuki, Kolokotroni — 90 sq.m. maisonette after renovation, kitchen (2)",
+        "Peuki, Kolokotroni — 90 sq.m. maisonette after renovation, kitchen (3)",
+        "Peuki, Kolokotroni — 90 sq.m. maisonette after renovation, bathroom (4)",
+        "Peuki, Kolokotroni — 90 sq.m. maisonette after renovation, living room and open-plan space (5)",
+        "Peuki, Kolokotroni — 90 sq.m. maisonette after renovation, living room and open-plan space (6)",
+        "Peuki, Kolokotroni — 90 sq.m. maisonette after renovation, living room and open-plan space (7)",
+        "Peuki, Kolokotroni — 90 sq.m. maisonette after renovation, kitchen (8)",
+        "Peuki, Kolokotroni — 90 sq.m. maisonette after renovation, kitchen (9)",
+        "Peuki, Kolokotroni — 90 sq.m. maisonette after renovation, kitchen (10)",
+        "Peuki, Kolokotroni — 90 sq.m. maisonette after renovation, kitchen (11)",
+        "Peuki, Kolokotroni — 90 sq.m. maisonette after renovation, kitchen detail (12)",
+        "Peuki, Kolokotroni — 90 sq.m. maisonette after renovation, kitchen (13)",
+        "Peuki, Kolokotroni — 90 sq.m. maisonette after renovation, kitchen (14)",
+        "Peuki, Kolokotroni — 90 sq.m. maisonette after renovation, living room and open-plan space (15)",
+        "Peuki, Kolokotroni — 90 sq.m. maisonette after renovation, living room and open-plan space (16)",
+        "Peuki, Kolokotroni — 90 sq.m. maisonette after renovation, living room and open-plan space (17)",
+        "Peuki, Kolokotroni — 90 sq.m. maisonette after renovation, kitchen (18)",
+        "Peuki, Kolokotroni — 90 sq.m. maisonette after renovation, entrance (19)",
+        "Peuki, Kolokotroni — 90 sq.m. maisonette after renovation, living room and open-plan space (20)",
+        "Peuki, Kolokotroni — 90 sq.m. maisonette after renovation, concealed LED ceiling lighting (21)",
+        "Peuki, Kolokotroni — 90 sq.m. maisonette after renovation, concealed LED ceiling lighting (22)",
+        "Peuki, Kolokotroni — 90 sq.m. maisonette after renovation, living room and open-plan space (23)",
+        "Peuki, Kolokotroni — 90 sq.m. maisonette after renovation, balcony door (24)",
+        "Peuki, Kolokotroni — 90 sq.m. maisonette after renovation, interior staircase (25)",
+        "Peuki, Kolokotroni — 90 sq.m. maisonette after renovation, interior staircase (26)",
+        "Peuki, Kolokotroni — 90 sq.m. maisonette after renovation, interior staircase (27)",
+        "Peuki, Kolokotroni — 90 sq.m. maisonette after renovation, balcony (28)",
+        "Peuki, Kolokotroni — 90 sq.m. maisonette after renovation, bedroom (29)",
+        "Peuki, Kolokotroni — 90 sq.m. maisonette after renovation, bedroom (30)",
+        "Peuki, Kolokotroni — 90 sq.m. maisonette after renovation, bedroom (31)",
+        "Peuki, Kolokotroni — 90 sq.m. maisonette after renovation, hallway (32)",
+        "Peuki, Kolokotroni — 90 sq.m. maisonette after renovation, bedroom (33)",
+        "Peuki, Kolokotroni — 90 sq.m. maisonette after renovation, bedroom (34)",
+        "Peuki, Kolokotroni — 90 sq.m. maisonette after renovation, new electrical panel (35)"
+      ],
+      "mapIframeTitle": "Peuki, Kolokotroni – project area",
+      "bulletPoints": [
+        "New kitchen with high-gloss white cabinets, black worktop and black backsplash",
+        "Bathroom with marble-look tiles, concealed LED lighting and glass shower enclosure",
+        "Interior staircase with contemporary design and subtle lighting",
+        "Linear concealed LED lighting in the open-plan living–kitchen area",
+        "Complete replacement of electrical and plumbing installations",
+        "New aluminium windows and security door",
+        "Marble floor polishing and parquet sanding and refinishing"
+      ],
+      "beforeAfterEyebrow": "Before & After",
+      "beforeAfterTitle": "The transformation, room by room",
+      "beforeAfterIntro": "Drag the handle across the photo to see how we found each space and how we handed it over. Same spots, same angles — the difference is the result of our work.",
+      "beforeLabel": "Before",
+      "afterLabel": "After",
+      "afterPhotosTitle": "After the renovation",
+      "beforePhotosTitle": "Before the renovation",
+      "dragHint": "← Drag to compare →",
+      "sliderLabel": "Before and after comparison",
+      "roomsLabel": "Choose a room",
+      "prevRoom": "Previous room",
+      "nextRoom": "Next room",
+      "transformationStats": [
+        {
+          "value": "90 m²",
+          "label": "Floor area"
+        },
+        {
+          "value": "2",
+          "label": "Levels"
+        },
+        {
+          "value": "2 + 1",
+          "label": "Bedrooms + bathroom"
+        },
+        {
+          "value": "Full",
+          "label": "Renovation"
+        }
+      ],
+      "rooms": {
+        "kitchen": {
+          "title": "Kitchen",
+          "caption": "From old wooden cabinets and worn tiles to a modern kitchen with high-gloss white cabinets, a black worktop, black backsplash and built-in appliances."
+        },
+        "living": {
+          "title": "Living room & open-plan space",
+          "caption": "The open-plan living–kitchen area gained linear concealed LED lighting, clean surfaces and bright floors that reflect natural light."
+        },
+        "bathroom": {
+          "title": "Bathroom",
+          "caption": "A complete rebuild: marble-look tiles, concealed LED lighting, a modern vanity unit and a glass shower enclosure with a black metal frame."
+        },
+        "stairs": {
+          "title": "Interior staircase",
+          "caption": "The dark staircase became a focal point of the home, with a new handrail and subtle lighting that connects the two levels harmoniously."
+        },
+        "bedroom": {
+          "title": "Master bedroom",
+          "caption": "Refinished parquet, neutral tones, a new wardrobe and ceiling lighting for a calm, bright bedroom."
+        },
+        "bedroom2": {
+          "title": "Second bedroom",
+          "caption": "Sanded and varnished parquet, new interior doors and built-in wardrobes with clean lines."
+        },
+        "balcony": {
+          "title": "Balcony",
+          "caption": "The balcony was cleaned and restored, with new aluminium frames opening the home up to the greenery of Peuki."
+        },
+        "electrical": {
+          "title": "Electrical installation",
+          "caption": "The old panel was replaced with a modern electrical panel, as part of the complete renewal of the installations."
+        }
+      },
+      "beforeGalleryAlts": [
+        "Peuki, Kolokotroni — 90 sq.m. maisonette before renovation, living room and open-plan space (1)",
+        "Peuki, Kolokotroni — 90 sq.m. maisonette before renovation, living room and open-plan space (2)",
+        "Peuki, Kolokotroni — 90 sq.m. maisonette before renovation, kitchen (3)",
+        "Peuki, Kolokotroni — 90 sq.m. maisonette before renovation, kitchen (4)",
+        "Peuki, Kolokotroni — 90 sq.m. maisonette before renovation, bathroom (5)",
+        "Peuki, Kolokotroni — 90 sq.m. maisonette before renovation, bathroom (6)",
+        "Peuki, Kolokotroni — 90 sq.m. maisonette before renovation, bathroom (7)",
+        "Peuki, Kolokotroni — 90 sq.m. maisonette before renovation, bathroom (8)",
+        "Peuki, Kolokotroni — 90 sq.m. maisonette before renovation, bedroom (9)",
+        "Peuki, Kolokotroni — 90 sq.m. maisonette before renovation, bedroom (10)",
+        "Peuki, Kolokotroni — 90 sq.m. maisonette before renovation, bedroom (11)",
+        "Peuki, Kolokotroni — 90 sq.m. maisonette before renovation, hallway (12)",
+        "Peuki, Kolokotroni — 90 sq.m. maisonette before renovation, interior staircase (13)",
+        "Peuki, Kolokotroni — 90 sq.m. maisonette before renovation, interior staircase (14)",
+        "Peuki, Kolokotroni — 90 sq.m. maisonette before renovation, hallway (15)",
+        "Peuki, Kolokotroni — 90 sq.m. maisonette before renovation, entrance (16)",
+        "Peuki, Kolokotroni — 90 sq.m. maisonette before renovation, entrance (17)",
+        "Peuki, Kolokotroni — 90 sq.m. maisonette before renovation, balcony (18)",
+        "Peuki, Kolokotroni — 90 sq.m. maisonette before renovation, balcony (19)",
+        "Peuki, Kolokotroni — 90 sq.m. maisonette before renovation, entrance (20)",
+        "Peuki, Kolokotroni — 90 sq.m. maisonette before renovation, new electrical panel (21)"
+      ]
+    },
+    "promytheos": {
+      "metaTitle": "Full psychology clinic renovation — Glyfada, Promytheos (49 sq.m.) | Filidis Group",
+      "metaDescription": "Completed renovation of a 49 sq.m. psychology clinic on Promytheos Street, Glyfada: new installations, plasterboard ceilings with spotlights, new tiles and wooden floor replacement.",
+      "title": "Glyfada – Promytheos 49 sq.m.",
+      "slug": "glyfada-promytheos-49",
+      "location": "Promytheos, Glyfada",
+      "area": "49 sq.m.",
+      "status": "Completed",
+      "type": "Commercial space",
+      "year": "1980",
+      "description": "The commercial space was fully renovated into a 49 sq.m. psychology clinic on Promytheos Street, Glyfada.",
+      "highlights": [],
+      "imageAlt": "Psychology clinic renovation Promytheos Glyfada – Filidis Group",
+      "heading": "Full psychology clinic renovation — 49 sq.m.",
+      "subtitle": "Promytheos, Glyfada · Commercial space renovation",
+      "heroImageAlt": "Glyfada, Promytheos — 49 sq.m. psychology clinic after renovation",
+      "specAreaValue": "Promytheos, Glyfada",
+      "specProjectValue": "Psychology clinic renovation",
+      "specSizeValue": "49 sq.m.",
+      "specPropertyTypeValue": "Commercial space",
+      "specFloorValue": "2nd floor",
+      "specYearBuiltValue": "1980",
+      "beforeAfterTitle": "Room-by-room transformation",
+      "beforeLabel": "Before",
+      "afterLabel": "After",
+      "afterPhotosTitle": "After the renovation",
+      "beforePhotosTitle": "Before the renovation",
+      "roomBathroom": "Bathroom",
+      "roomMain": "Main room",
+      "roomBalcony": "Balcony",
+      "roomSecondary": "Room",
+      "paragraphs": [
+        "The commercial space was fully renovated, acquiring a modern and refined aesthetic with emphasis on functionality, material quality and creating a pleasant environment for professionals and visitors.",
+        "As part of the renovation, the plumbing and electrical installations were completely replaced, ensuring modern and upgraded infrastructure. Plasterboard ceilings with integrated spotlights were built, providing even lighting and a contemporary design throughout all spaces.",
+        "At the same time, new tiles were installed across the entire floor and on the balcony, upgrading the property both aesthetically and functionally. The water supply was also replaced, along with a full replacement of the wooden flooring, giving the space a renewed character and high-end finish.",
+        "The final result reflects a complete renovation, where every intervention has contributed to creating a modern, carefully finished and functional commercial environment, suitable for housing a psychology clinic."
+      ],
+      "bulletPoints": [
+        "Complete replacement of plumbing and electrical installations",
+        "New water supply line",
+        "Plasterboard ceilings with recessed spotlights",
+        "New floor tiles throughout and on the balcony",
+        "Complete replacement of the wooden flooring"
+      ],
+      "galleryAlts": [
+        "Glyfada, Promytheos — psychology clinic after renovation, main photo",
+        "Glyfada, Promytheos — after renovation, photo 1",
+        "Glyfada, Promytheos — after renovation, photo 2",
+        "Glyfada, Promytheos — after renovation, photo 3",
+        "Glyfada, Promytheos — after renovation, photo 4",
+        "Glyfada, Promytheos — after renovation, photo 5",
+        "Glyfada, Promytheos — after renovation, photo 6",
+        "Glyfada, Promytheos — after renovation, photo 7",
+        "Glyfada, Promytheos — after renovation, photo 8",
+        "Glyfada, Promytheos — after renovation, photo 9",
+        "Glyfada, Promytheos — after renovation, photo 10",
+        "Glyfada, Promytheos — after renovation, photo 11",
+        "Glyfada, Promytheos — after renovation, photo 12",
+        "Glyfada, Promytheos — after renovation, photo 13",
+        "Glyfada, Promytheos — after renovation, photo 14",
+        "Glyfada, Promytheos — after renovation, photo 15",
+        "Glyfada, Promytheos — after renovation, photo 16",
+        "Glyfada, Promytheos — after renovation, photo 17",
+        "Glyfada, Promytheos — after renovation, photo 18",
+        "Glyfada, Promytheos — after renovation, photo 19"
+      ],
+      "beforeGalleryAlts": [
+        "Glyfada, Promytheos — before renovation, photo 1",
+        "Glyfada, Promytheos — before renovation, photo 2",
+        "Glyfada, Promytheos — before renovation, photo 3",
+        "Glyfada, Promytheos — before renovation, photo 4",
+        "Glyfada, Promytheos — before renovation, photo 5",
+        "Glyfada, Promytheos — before renovation, photo 6",
+        "Glyfada, Promytheos — before renovation, photo 7",
+        "Glyfada, Promytheos — before renovation, photo 8",
+        "Glyfada, Promytheos — before renovation, photo 9",
+        "Glyfada, Promytheos — before renovation, photo 10",
+        "Glyfada, Promytheos — before renovation, photo 11",
+        "Glyfada, Promytheos — before renovation, photo 12"
+      ],
+      "mapIframeTitle": "Promytheos, Glyfada – project area"
+    },
+    "tsiller": {
+      "metaTitle": "Full apartment renovation — Athens, Tsiller (30 sq.m.) | Filidis Group",
+      "metaDescription": "Complete renovation of a 30 sq.m. apartment in Ano Patisia, Tsiller: new installations, modern kitchen and bathroom, open layout.",
+      "title": "Athens – Tsiller 30 sq.m.",
+      "slug": "athens-tsiller-28",
+      "location": "Tsiller, Ano Patisia",
+      "area": "30 sq.m.",
+      "status": "Completed",
+      "type": "Home renovation",
+      "year": "1984",
+      "description": "Complete renovation of a 30 sq.m. apartment in Ano Patisia, Tsiller.",
+      "highlights": [],
+      "imageAlt": "Apartment renovation Tsiller Ano Patisia – Filidis Group",
+      "heading": "Full apartment renovation — 30 sq.m.",
+      "subtitle": "Athens, Ano Patisia, Tsiller · Residential renovation",
+      "heroImageAlt": "Athens, Tsiller — 30 sq.m. apartment, main view after renovation",
+      "specAreaValue": "Athens, Ano Patisia",
+      "specProjectValue": "Residential renovation",
+      "specSizeValue": "30 sq.m.",
+      "specPropertyTypeValue": "Apartment",
+      "specFloorValue": "1st floor",
+      "specYearBuiltValue": "1984",
+      "beforeAfterTitle": "The transformation",
+      "beforeLabel": "Before",
+      "afterLabel": "After",
+      "afterPhotosTitle": "After the renovation",
+      "beforePhotosTitle": "Before the renovation",
+      "paragraphs": [
+        "In the centre of Athens, we completed a full apartment renovation, giving the space new life through contemporary interventions, upgraded installations and carefully considered aesthetic choices.",
+        "The project included a complete replacement of the plumbing and electrical systems, as well as a new water supply connection, ensuring modern infrastructure and greater reliability for everyday living.",
+        "Particular emphasis was placed on reshaping the interiors. The old kitchen was replaced with a brand-new, contemporary design highlighted by beautiful lighting. Likewise, the bathroom was fully renewed, gaining an elegant look with carefully designed lighting that brings out every detail.",
+        "To create a more open and spacious feel, we removed the partition wall between the hall and the kitchen, improving flow and connection between rooms. At the same time, the old parquet was removed and replaced with new tiles, delivering a uniform, modern result.",
+        "As part of the overall renewal, we carried out full plastering and painting, while replacing the aluminium window frames and the interior entrance door.",
+        "Respecting the client's wishes, we kept the interior doors and wardrobe doors, which were painted and refreshed to match the apartment's contemporary style.",
+        "The result is a radically renewed home where functionality meets modern aesthetics, carefully designed lighting and smart use of every space.",
+        "A project that shows that a proper renovation is not only about refreshing the look of a property, but also about upgrading the everyday living experience as a whole."
+      ],
+      "bulletPoints": [
+        "Complete replacement of plumbing and electrical installations",
+        "New water supply line",
+        "New kitchen with carefully designed lighting",
+        "Fully renovated bathroom with new lighting",
+        "Removal of the wall between the hall and the kitchen",
+        "New tiles replacing the old parquet",
+        "Full skim coating and painting",
+        "New aluminium windows and interior entrance door",
+        "Interior doors and wardrobe doors repainted and refreshed"
+      ],
+      "galleryAlts": [
+        "Athens, Tsiller — after renovation, main photo",
+        "Athens, Tsiller — after renovation, photo 1",
+        "Athens, Tsiller — after renovation, photo 2",
+        "Athens, Tsiller — after renovation, photo 3",
+        "Athens, Tsiller — after renovation, photo 4",
+        "Athens, Tsiller — after renovation, photo 5",
+        "Athens, Tsiller — after renovation, photo 6",
+        "Athens, Tsiller — after renovation, photo 7",
+        "Athens, Tsiller — after renovation, photo 8",
+        "Athens, Tsiller — after renovation, photo 9",
+        "Athens, Tsiller — after renovation, photo 10",
+        "Athens, Tsiller — after renovation, photo 11",
+        "Athens, Tsiller — after renovation, photo 12"
+      ],
+      "beforeGalleryAlts": [
+        "Athens, Tsiller — before renovation, photo 1",
+        "Athens, Tsiller — before renovation, photo 2",
+        "Athens, Tsiller — before renovation, photo 3",
+        "Athens, Tsiller — before renovation, photo 4",
+        "Athens, Tsiller — before renovation, photo 5",
+        "Athens, Tsiller — before renovation, photo 6",
+        "Athens, Tsiller — before renovation, photo 7",
+        "Athens, Tsiller — before renovation, photo 8",
+        "Athens, Tsiller — before renovation, photo 9",
+        "Athens, Tsiller — before renovation, photo 10",
+        "Athens, Tsiller — before renovation, photo 11",
+        "Athens, Tsiller — before renovation, photo 12",
+        "Athens, Tsiller — before renovation, photo 13"
+      ],
+      "mapIframeTitle": "Tsiller, Ano Patisia – project area"
+    },
+    "mavili": {
+      "metaTitle": "Full apartment renovation — Athens, Mavili (60 sq.m.) | Filidis Group",
+      "metaDescription": "Full renovation of a 60 sq.m. apartment in Mavili, Athens. Project in progress aiming to create a modern, functional and elegant space.",
+      "title": "Athens – Mavili 60 sq.m.",
+      "slug": "athens-mavili-60",
+      "location": "Mavili, Athens",
+      "area": "60 sq.m.",
+      "status": "In progress",
+      "type": "Residential – Renovation",
+      "year": "1982",
+      "description": "Full renovation of a 60 sq.m. apartment on the 2nd floor in Mavili, Athens. Project in progress with a complete transformation of the space.",
+      "highlights": [],
+      "imageAlt": "Apartment renovation Mavili Athens – Filidis Group",
+      "heading": "Full apartment renovation — 60 sq.m.",
+      "subtitle": "Mavili, Athens · Apartment renovation",
+      "heroImageAlt": "Athens, Mavili — 60 sq.m. apartment, main project view",
+      "specAreaValue": "Mavili, Athens",
+      "specProjectValue": "Apartment renovation",
+      "specSizeValue": "60 sq.m.",
+      "specPropertyTypeValue": "Apartment",
+      "specFloorValue": "2nd",
+      "specYearBuiltValue": "1982",
+      "paragraphs": [
+        "In the centre of Athens, a property is currently undergoing works with the aim of a complete transformation into a modern, functional and elegant space.",
+        "The project involves a full renovation, with interventions that will comprehensively upgrade the property’s appearance, functionality and aesthetics. With careful design and attention to detail, the space will be reshaped to meet contemporary requirements, combining practicality, a modern style and a quality result.",
+        "Works are in progress and every stage contributes to creating a renewed property with a new outlook and an upgraded character.",
+        "A new renovation project in the centre of Athens, where an existing space is gradually being transformed into something entirely new."
+      ],
+      "bulletPoints": [],
+      "galleryAlts": [
+        "Athens, Mavili — 60 sq.m. apartment, main project photo",
+        "Athens, Mavili — 60 sq.m. apartment, photo 1",
+        "Athens, Mavili — 60 sq.m. apartment, photo 2",
+        "Athens, Mavili — 60 sq.m. apartment, photo 3",
+        "Athens, Mavili — 60 sq.m. apartment, photo 4",
+        "Athens, Mavili — 60 sq.m. apartment, photo 5"
+      ],
+      "mapIframeTitle": "Mavili, Athens – project area"
+    },
+    "marousi": {
+      "metaTitle": "Full apartment renovation — Marousi, Mesologgiou (112 sq.m.) | Filidis Group",
+      "metaDescription": "Full renovation of a 112 sq.m. ground-floor apartment in Marousi: new electrical and plumbing, floors, kitchen, bathrooms, windows and interior joinery. Project in progress.",
+      "title": "Marousi – Mesologgiou 112 sq.m.",
+      "slug": "marousi-mesologgiou-112",
+      "location": "Mesologgiou, Marousi",
+      "area": "112 sq.m.",
+      "status": "In progress",
+      "type": "Residential – Renovation",
+      "year": "1982",
+      "description": "Full renovation of a 112 sq.m. ground-floor apartment in Marousi. Project in progress, from start to finish.",
+      "highlights": [],
+      "imageAlt": "Apartment renovation Marousi, Mesologgiou – Filidis Group",
+      "heading": "Full apartment renovation — 112 sq.m.",
+      "subtitle": "Mesologgiou, Marousi · Apartment renovation",
+      "heroImageAlt": "Marousi, Mesologgiou — 112 sq.m. apartment, main project view",
+      "specAreaValue": "Mesologgiou, Marousi",
+      "specProjectValue": "Apartment Renovation",
+      "specSizeValue": "112 m²",
+      "specPropertyTypeValue": "Residence",
+      "specFloorValue": "Ground floor",
+      "specYearBuiltValue": "1982",
+      "paragraphs": [
+        "In one of the quietest and most beautiful neighbourhoods of Marousi, set in green surroundings that offer calm and quality of life, lies a 112 sq.m. apartment that is currently being transformed through a full, start-to-finish renovation.",
+        "The project covers a complete renewal of every space and installation, with work on every element of the home. From the electrical and plumbing infrastructure to the floors, kitchen, bathrooms, windows and interior joinery, every detail is designed with quality, ergonomics and contemporary aesthetics in mind.",
+        "Particular emphasis is placed on making the most of the 112 sq.m., creating comfortable, elegant spaces with clean modern lines, carefully chosen materials and a high standard of workmanship."
+      ],
+      "bulletPoints": [
+        "New electrical installation",
+        "New plumbing installation",
+        "New flooring throughout",
+        "New kitchen",
+        "Bathroom renovation",
+        "New windows and doors",
+        "Interior joinery and space planning"
+      ],
+      "photosTitle": "The space before the renovation",
+      "photosIntro": "The existing condition of the apartment when we took on the project. Photos of the finished result will be added once the works are complete.",
+      "galleryAlts": [
+        "Marousi, Mesologgiou — 112 sq.m. apartment, main project view",
+        "Marousi, Mesologgiou — 112 sq.m. apartment, existing condition: living room 1",
+        "Marousi, Mesologgiou — 112 sq.m. apartment, existing condition: living room 2",
+        "Marousi, Mesologgiou — 112 sq.m. apartment, existing condition: living room 3",
+        "Marousi, Mesologgiou — 112 sq.m. apartment, existing condition: living room 4",
+        "Marousi, Mesologgiou — 112 sq.m. apartment, existing condition: living room 5",
+        "Marousi, Mesologgiou — 112 sq.m. apartment, existing condition: hallway and built-in storage 1",
+        "Marousi, Mesologgiou — 112 sq.m. apartment, existing condition: hallway and built-in storage 2",
+        "Marousi, Mesologgiou — 112 sq.m. apartment, existing condition: hallway and built-in storage 3",
+        "Marousi, Mesologgiou — 112 sq.m. apartment, existing condition: kitchen 1",
+        "Marousi, Mesologgiou — 112 sq.m. apartment, existing condition: kitchen 2",
+        "Marousi, Mesologgiou — 112 sq.m. apartment, existing condition: kitchen 3",
+        "Marousi, Mesologgiou — 112 sq.m. apartment, existing condition: kitchen 4",
+        "Marousi, Mesologgiou — 112 sq.m. apartment, existing condition: bathroom 1",
+        "Marousi, Mesologgiou — 112 sq.m. apartment, existing condition: bathroom 2",
+        "Marousi, Mesologgiou — 112 sq.m. apartment, existing condition: bathroom 3",
+        "Marousi, Mesologgiou — 112 sq.m. apartment, existing condition: bathroom 4",
+        "Marousi, Mesologgiou — 112 sq.m. apartment, existing condition: bathroom 5",
+        "Marousi, Mesologgiou — 112 sq.m. apartment, existing condition: bathroom 6",
+        "Marousi, Mesologgiou — 112 sq.m. apartment, existing condition: existing electrical panel",
+        "Marousi, Mesologgiou — 112 sq.m. apartment, existing condition: bedroom 1",
+        "Marousi, Mesologgiou — 112 sq.m. apartment, existing condition: bedroom 2",
+        "Marousi, Mesologgiou — 112 sq.m. apartment, existing condition: bedroom 3",
+        "Marousi, Mesologgiou — 112 sq.m. apartment, existing condition: bedroom 4",
+        "Marousi, Mesologgiou — 112 sq.m. apartment, existing condition: bedroom 5",
+        "Marousi, Mesologgiou — 112 sq.m. apartment, existing condition: bedroom 6",
+        "Marousi, Mesologgiou — 112 sq.m. apartment, existing condition: bedroom 7"
+      ],
+      "mapIframeTitle": "Mesologgiou, Marousi – project area"
+    },
+    "ui": {
+      "backToProjects": "All projects",
+      "descriptionTitle": "Project description",
+      "description": "Description",
+      "photosTitle": "Project photos",
+      "mapSectionTitle": "Location on the map",
+      "documentsTitle": "Project documents",
+      "plansTitle": "Floor plans & elevations",
+      "mapTitle": "Map",
+      "videoTitle": "Project video presentation",
+      "videoFallback": "Your browser does not support video playback.",
+      "specs": {
+        "area": "Area",
+        "project": "Project",
+        "size": "Size",
+        "propertyType": "Property type",
+        "housingType": "Housing type",
+        "floor": "Floor",
+        "floors": "Floors",
+        "yearBuilt": "Year built"
+      },
+      "projectCta": {
+        "eyebrow": "The next project could be yours",
+        "title": "Planning a similar renovation?",
+        "text": "Tell us about your space and get a free cost and timeline estimate, with no obligation.",
+        "button": "Free estimate",
+        "phoneLabel": "or call us"
+      },
+      "progress": {
+        "title": "Works progress",
+        "intro": "We update the project's progress at every key stage.",
+        "done": "Completed",
+        "current": "In progress",
+        "upcoming": "Next",
+        "steps": [
+          "Brief & planning",
+          "Demolition",
+          "Electrical & plumbing",
+          "Floors & tiling",
+          "Kitchen & bathrooms",
+          "Finishes & handover"
+        ]
+      },
+      "scopeTitle": "Project scope",
+      "scopeTitleCompleted": "Works carried out"
+    },
+    "aigaleoMpanio": {
+      "metaTitle": "Bathroom renovation — Aigaleo (4 sq.m.) · Before & After | Filidis Group",
+      "metaDescription": "Full renovation of a 4 sq.m. bathroom in Aigaleo: new plumbing and electrics, marble-look tiles, glass shower enclosure and LED mirror. See before and after photos.",
+      "title": "Aigaleo – Bathroom renovation 4 sq.m.",
+      "slug": "aigaleo-mpanio-4",
+      "location": "Aigaleo",
+      "area": "4 sq.m.",
+      "status": "Completed",
+      "type": "Bathroom renovation",
+      "year": "1975",
+      "imageAlt": "Bathroom renovation Aigaleo – Filidis Group",
+      "heading": "Full bathroom renovation — 4 sq.m.",
+      "subtitle": "Aigaleo · Apartment bathroom renovation",
+      "specAreaValue": "Aigaleo",
+      "specProjectValue": "Full Bathroom Renovation",
+      "specSizeValue": "4 m²",
+      "specPropertyTypeValue": "Apartment",
+      "specFloorValue": "Ground floor",
+      "specYearBuiltValue": "1975",
+      "paragraphs": [
+        "A complete bathroom renovation in Aigaleo, aiming to create a modern, functional and elegant space where build quality meets contemporary design.",
+        "The works included a full replacement of the plumbing and electrical installations, providing modern infrastructure and reliability for many years. The old surfaces were stripped out and new tiles were laid, completely renewing the look of the room.",
+        "Within just 4 sq.m. we fitted a glass shower enclosure with a rain shower column, a wall-hung vanity unit, an LED-lit mirror, recessed wall shelves and space for a washing machine — without the room losing its comfort.",
+        "The works were completed with the necessary painting, giving a uniform, well-finished result. Every stage of the renovation was carried out with great attention to detail, focusing on both functionality and the quality of materials and workmanship.",
+        "The end result is a fully renovated bathroom with new installations, modern aesthetics and a complete construction approach."
+      ],
+      "bulletPoints": [
+        "Full replacement of plumbing installations",
+        "New electrical installation",
+        "Old surfaces removed, new wall and floor tiles",
+        "Glass shower enclosure with rain shower column",
+        "Wall-hung vanity unit and LED-lit mirror",
+        "Concealed cistern and recessed wall shelves",
+        "Painting works"
+      ],
+      "galleryAlts": [
+        "Aigaleo — 4 sq.m. bathroom after renovation, vanity with LED mirror and shower enclosure (1)",
+        "Aigaleo — 4 sq.m. bathroom after renovation, vanity unit, shower enclosure and washing machine space (2)"
+      ],
+      "beforeGalleryAlts": [
+        "Aigaleo — 4 sq.m. bathroom before renovation, old washbasin and shower tray with curtain"
+      ],
+      "mapIframeTitle": "Aigaleo - project area",
+      "beforeAfterEyebrow": "Before & After",
+      "beforeAfterTitle": "From the old bathroom to the new one",
+      "beforeAfterIntro": "Drag the handle across the photo to see how we found the bathroom and how we handed it over. Same room, same angle — the difference is the result of our work.",
+      "beforeLabel": "Before",
+      "afterLabel": "After",
+      "afterPhotosTitle": "After the renovation",
+      "beforePhotosTitle": "Before the renovation",
+      "dragHint": "← Drag to compare →",
+      "sliderLabel": "Before and after comparison",
+      "roomsLabel": "Choose view",
+      "prevRoom": "Previous view",
+      "nextRoom": "Next view",
+      "transformationStats": [
+        {
+          "value": "4 m²",
+          "label": "Area"
+        },
+        {
+          "value": "1975",
+          "label": "Year built"
+        },
+        {
+          "value": "Ground",
+          "label": "Floor"
+        },
+        {
+          "value": "Full",
+          "label": "Renovation"
+        }
+      ],
+      "rooms": {
+        "overview": {
+          "title": "Overall view",
+          "caption": "From old tiles, a pedestal washbasin and a curtained shower tray, to a bright bathroom with marble-look tiles, a wall-hung vanity, LED mirror and glass shower enclosure."
+        },
+        "shower": {
+          "title": "Vanity & shower",
+          "caption": "A new rain shower column, recessed wall shelves, wood-look floor tiles and space for a washing machine — all in just 4 sq.m."
+        }
+      }
+    },
+    "gkizi": {
+      "metaTitle": "Full apartment renovation — Gkizi, Lokridos (68 sq.m.) | Filidis Group",
+      "metaDescription": "Full renovation of a 68 sq.m. apartment in Gkizi, Athens: new wiring with a three-row electrical panel, new plumbing, aluminium windows, tiles, kitchen and a home office. Project in progress.",
+      "title": "Athens – Gkizi, Lokridos 68 sq.m.",
+      "slug": "athens-gkizi-lokridos-68",
+      "location": "Lokridos, Gkizi, Athens",
+      "area": "68 sq.m.",
+      "status": "In progress",
+      "type": "Residential – Renovation",
+      "year": "1970",
+      "description": "Full renovation of a 68 sq.m. second-floor apartment in Gkizi, Athens. A renovation from the ground up, from the installations to the final finishes.",
+      "highlights": [],
+      "imageAlt": "Apartment renovation Gkizi, Lokridos – Filidis Group",
+      "heading": "Full apartment renovation — 68 sq.m.",
+      "subtitle": "Lokridos, Gkizi, Athens · Apartment renovation",
+      "heroImageAlt": "Gkizi, Lokridos — 68 sq.m. apartment, main project view",
+      "specAreaValue": "Gkizi, Lokridos",
+      "specProjectValue": "Apartment Renovation",
+      "specSizeValue": "68 m²",
+      "specPropertyTypeValue": "Apartment",
+      "specFloorValue": "2nd floor",
+      "specYearBuiltValue": "1970",
+      "paragraphs": [
+        "In Gkizi, in the heart of Athens, a complete full-scale renovation of a second-floor apartment is getting under way, aiming to transform the property into a modern, functional home with a high level of finish.",
+        "This is a renovation from the ground up: all existing installations and the main surfaces of the apartment will be replaced, giving the property an entirely new identity.",
+        "The works include a complete rewiring with a new three-row electrical panel, as well as brand-new plumbing. New aluminium windows and new interior doors will also be fitted, upgrading both the functionality and the overall look of the home.",
+        "The floors receive special attention: the existing mosaic will be removed and replaced with new tiles, giving every room a modern, uniform character.",
+        "The renovation also includes a brand-new modern kitchen, designed around ergonomics, aesthetics and the practical use of the available space. Another key layout change is converting one of the rooms into a modern home office, adding functionality and a comfortable place to work from home.",
+        "One more property getting a completely new life, through a full renovation that changes everything, from the installations to the final look of the space."
+      ],
+      "bulletPoints": [
+        "New electrical wiring",
+        "New three-row electrical panel",
+        "New plumbing",
+        "New aluminium windows",
+        "New interior doors",
+        "Mosaic floor removed, new tiles laid",
+        "New modern kitchen",
+        "Room converted into a home office"
+      ],
+      "photosTitle": "The space before the renovation",
+      "photosIntro": "The existing condition of the apartment when we took on the project. Photos of the finished result will be added once the works are complete.",
+      "galleryAlts": [
+        "Gkizi, Lokridos — 68 sq.m. apartment, main project view",
+        "Gkizi, Lokridos — 68 sq.m. apartment, existing condition: entrance",
+        "Gkizi, Lokridos — 68 sq.m. apartment, existing condition: entrance hall",
+        "Gkizi, Lokridos — 68 sq.m. apartment, existing condition: living room 1",
+        "Gkizi, Lokridos — 68 sq.m. apartment, existing condition: living room 2",
+        "Gkizi, Lokridos — 68 sq.m. apartment, existing condition: living room 3",
+        "Gkizi, Lokridos — 68 sq.m. apartment, existing condition: kitchen 1",
+        "Gkizi, Lokridos — 68 sq.m. apartment, existing condition: kitchen 2",
+        "Gkizi, Lokridos — 68 sq.m. apartment, existing condition: kitchen 3",
+        "Gkizi, Lokridos — 68 sq.m. apartment, existing condition: room 1",
+        "Gkizi, Lokridos — 68 sq.m. apartment, existing condition: room 2",
+        "Gkizi, Lokridos — 68 sq.m. apartment, existing condition: room 3",
+        "Gkizi, Lokridos — 68 sq.m. apartment, existing condition: room 4",
+        "Gkizi, Lokridos — 68 sq.m. apartment, existing condition: hallway",
+        "Gkizi, Lokridos — 68 sq.m. apartment, existing condition: existing electrical panel",
+        "Gkizi, Lokridos — 68 sq.m. apartment, existing condition: bathroom 1",
+        "Gkizi, Lokridos — 68 sq.m. apartment, existing condition: bathroom 2",
+        "Gkizi, Lokridos — 68 sq.m. apartment, existing condition: bathroom 3",
+        "Gkizi, Lokridos — 68 sq.m. apartment, existing condition: bathroom 4"
+      ],
+      "mapIframeTitle": "Lokridos, Gkizi - project area"
+    },
+    "filonos": {
+      "metaTitle": "Full apartment renovation — Nikaia, Filonos (40 sq.m.) | Filidis Group",
+      "metaDescription": "Full renovation of a 40 sq.m. apartment in Nikaia: new electrical and plumbing, aluminium windows, a new kitchen, laminate floors, bathroom renovation and full repainting. Project in progress.",
+      "title": "Nikaia – Filonos 40 sq.m.",
+      "slug": "nikaia-filonos-40",
+      "location": "Filonos, Nikaia",
+      "area": "40 sq.m.",
+      "status": "In progress",
+      "type": "Residential – Renovation",
+      "year": "1968",
+      "description": "Full renovation of a 40 sq.m. first-floor apartment in Nikaia. Project in progress, with complete renewal of installations and surfaces.",
+      "highlights": [],
+      "imageAlt": "Apartment renovation Nikaia, Filonos – Filidis Group",
+      "heading": "Full apartment renovation — 40 sq.m.",
+      "subtitle": "Filonos, Nikaia · Apartment renovation",
+      "heroImageAlt": "Nikaia, Filonos — 40 sq.m. apartment, main project view",
+      "specAreaValue": "Filonos, Nikaia",
+      "specProjectValue": "Apartment Renovation",
+      "specSizeValue": "40 m²",
+      "specPropertyTypeValue": "Apartment",
+      "specFloorValue": "1st floor",
+      "specYearBuiltValue": "1968",
+      "paragraphs": [
+        "In Nikaia, on the first floor of a building constructed in 1968, a complete full-scale apartment renovation is under way, aiming to radically upgrade the home and turn it into a modern, functional and attractive living space.",
+        "The project covers a complete renewal of all main installations and surfaces, with full replacement of the electrical and plumbing networks and new aluminium windows, for better functionality and greater comfort.",
+        "Inside, a brand-new kitchen will be installed, designed for modern looks and practicality, while all floors will be finished in laminate, creating a uniform, warm result throughout the home.",
+        "The bathroom will be fully renewed with new tiles, gaining a modern character and an upgraded look. The whole apartment will also be repainted, completing its transformation.",
+        "Every task has been planned around quality, functionality and creating a home that meets today's needs. One more full renovation in progress, turning an older property into a modern home, upgraded down to the last detail."
+      ],
+      "bulletPoints": [
+        "New electrical installations",
+        "New plumbing",
+        "New aluminium windows",
+        "New kitchen",
+        "Laminate floors throughout",
+        "Bathroom renovation with new tiles",
+        "Full repainting"
+      ],
+      "photosTitle": "The space before the renovation",
+      "photosIntro": "The condition of the apartment at the start of the works. Photos of the finished result will be added once the project is complete.",
+      "galleryAlts": [
+        "Nikaia, Filonos — 40 sq.m. apartment, main project view",
+        "Nikaia, Filonos — 40 sq.m. apartment, before the renovation: building entrance",
+        "Nikaia, Filonos — 40 sq.m. apartment, before the renovation: entrance hall",
+        "Nikaia, Filonos — 40 sq.m. apartment, before the renovation: hallway",
+        "Nikaia, Filonos — 40 sq.m. apartment, before the renovation: living room 1",
+        "Nikaia, Filonos — 40 sq.m. apartment, before the renovation: living room 2",
+        "Nikaia, Filonos — 40 sq.m. apartment, before the renovation: bedroom 1",
+        "Nikaia, Filonos — 40 sq.m. apartment, before the renovation: bedroom 2",
+        "Nikaia, Filonos — 40 sq.m. apartment, before the renovation: kitchen 1",
+        "Nikaia, Filonos — 40 sq.m. apartment, before the renovation: kitchen 2",
+        "Nikaia, Filonos — 40 sq.m. apartment, before the renovation: kitchen 3",
+        "Nikaia, Filonos — 40 sq.m. apartment, before the renovation: hallway to the bathroom",
+        "Nikaia, Filonos — 40 sq.m. apartment, before the renovation: bathroom 1",
+        "Nikaia, Filonos — 40 sq.m. apartment, before the renovation: bathroom 2"
+      ],
+      "mapIframeTitle": "Filonos, Nikaia - project area"
+    }
+  },
+  "testimonials": {
+    "items": {
+      "review-mitsialos": {
+        "author": "Alexandros Mitsialos",
+        "text": "We did a complete renovation of our house in Alimos and we were absolutely satisfied. The team had great experience and it showed from day one. Any problem that arose was resolved immediately without delays or excuses. The result was excellent and the collaboration impeccable. We recommend them wholeheartedly!"
+      },
+      "review-fayi": {
+        "author": "Faye A.",
+        "text": "A very good experience with our bathroom renovation! Everything was done carefully and with a great result. The team was very polite and cooperative throughout. The renovation was completed in 8 days, as agreed. We recommend them!"
+      },
+      "review-panidhs": {
+        "author": "Filippos Panidhs",
+        "text": "Very good work on the full interior painting and the replacement of the decorative ceiling cornice. Clean, careful and with a great result. They finished on time and without any trouble. I recommend them!"
+      },
+      "review-christy": {
+        "author": "Christy Eu",
+        "text": "Very good work on the exterior insulation! The result is visible both in the look of the house and in the difference in temperature."
+      },
+      "review-erika": {
+        "author": "Erika Likomani",
+        "text": "Outstanding professionals and truly top-tier in their field. Our communication was direct, pleasant and very helpful. I was completely satisfied with our collaboration. I recommend them unreservedly!"
+      },
+      "review-nikol": {
+        "author": "Nikol Konstante",
+        "text": "Full apartment renovation by Filidis Group. Lightning-fast service, during a very difficult season (July). Guaranteed quality, dedication and pride in their work! Choose them!"
+      },
+      "review-euaggelia": {
+        "author": "Evgenia Katramadou",
+        "text": "Very good work on the laminate installation! Fast, careful and with a very nice result. I recommend them unreservedly!"
+      },
+      "review-adonis": {
+        "author": "Adonis Antoniou",
+        "text": "Amazing professionals! Impeccable service and reasonable prices!"
+      }
+    }
+  },
+  "api": {
+    "rateLimit": "You have exceeded the request limit. Please try again later.",
+    "invalid": "Invalid request.",
+    "tooLong": "Your message exceeds the maximum permitted length.",
+    "invalidEmail": "The email address provided is not valid.",
+    "missingFields": "Please complete all required fields.",
+    "invalidInterest": "Invalid area of interest selected.",
+    "invalidProgram": "Invalid investment programme selected.",
+    "sendFailed": "Submission failed. Please contact us directly."
+  },
+  "gallery": {
+    "zoom": "Enlarge: {alt}",
+    "lightboxAria": "Image viewer",
+    "close": "Close",
+    "previous": "Previous",
+    "next": "Next",
+    "carouselAria": "Project photos",
+    "previousPhoto": "Previous photo",
+    "nextPhoto": "Next photo"
+  },
+  "clinicMedia": {
+    "heading": "Video Tour",
+    "description": "Vertical phone videos in a soft cinematic presentation. Videos stay muted; background music plays separately.",
+    "musicHint": "Click any video to start the background music.",
+    "musicPlaying": "Music is playing.",
+    "playAria": "Play music and show video {n}",
+    "viewProject": "View project",
+    "videoLabel": "Video {n}: {title}",
+    "videos": [
+      "Reception / space walkthrough",
+      "Lighting detail",
+      "Interior flow",
+      "Clinic visual identity"
+    ]
+  },
+  "perioxes": {
+    "hubMetaTitle": "Service areas Athens & Piraeus | Filidis Group",
+    "hubMetaDescription": "Filidis Group handles renovations and construction in Athens, Piraeus and Athens suburbs. See projects by municipality.",
+    "hubHeading": "Areas we serve",
+    "hubSubtitle": "Home, commercial and Airbnb renovations across Athens, Piraeus and the suburbs — with real completed projects.",
+    "hubIntro": "Our HQ is in Agios Dimitrios. We work daily across Attica: central Athens, Piraeus and southern/western suburbs, with turnkey delivery and clear pricing.",
+    "servedLabel": "We serve:",
+    "servicesTitle": "Services in this area",
+    "projectsTitle": "Projects in this area",
+    "projectsEmpty": "Our headquarters is here — request an estimate for your local project.",
+    "nearbyTitle": "Nearby areas",
+    "faqTitle": "Frequently asked questions",
+    "ctaEyebrow": "FREE ESTIMATE",
+    "ctaText": "Tell us about your space in {area} — we reply quickly.",
+    "ctaButton": "Request an estimate",
+    "breadcrumbHub": "Areas",
+    "homeSection": {
+      "title": "Athens · Piraeus · Athens suburbs",
+      "subtitle": "Local presence with completed projects across Attica.",
+      "seeAll": "All areas"
+    },
+    "areas": {
+      "athina": {
+        "name": "Athens",
+        "metaTitle": "Renovations Athens | Filidis Group",
+        "metaDescription": "Apartment and home renovations in Athens by Filidis Group. Turnkey projects with real examples in the city centre and Akadimia Platonos.",
+        "heading": "Renovations in Athens",
+        "subtitle": "From the centre to Athens neighbourhoods — full renovations with design, crews and handover.",
+        "body": [
+          "Athens needs crews who understand older apartment buildings, permits and dense neighbourhoods. Filidis Group delivers full and partial renovations for homes, Airbnb and commercial spaces in the city.",
+          "Our portfolio includes projects such as Tsiller in the centre and a large renovation in Akadimia Platonos — proof of schedule discipline and finish quality."
+        ],
+        "faq": [
+          {
+            "question": "Do you renovate apartments in central Athens?",
+            "answer": "Yes. We handle apartments and homes in Athens, including older buildings, with full crew coordination and respect for building rules."
+          },
+          {
+            "question": "How long does a full renovation take in Athens?",
+            "answer": "It depends on size and scope. After a site visit we give a realistic timeline; typical home projects take weeks to a few months."
+          },
+          {
+            "question": "Do you cover areas beyond the centre?",
+            "answer": "Yes. We cover Athens, Piraeus and Athens suburbs (e.g. Glyfada, Kallithea, Nikaia, Palaio Faliro). HQ is in Agios Dimitrios."
+          },
+          {
+            "question": "Can renovation be combined with an investment program?",
+            "answer": "Yes. We support Golden Visa, Buy–Renovate–Rent and Flip with renovation ready for rental or resale in Attica."
+          }
+        ]
+      },
+      "peiraias": {
+        "name": "Piraeus",
+        "metaTitle": "Renovations Piraeus | Filidis Group",
+        "metaDescription": "Home and Airbnb renovations in Piraeus. Completed projects in Kaminia and Pasalimani by Filidis Group.",
+        "heading": "Renovations in Piraeus",
+        "subtitle": "Kaminia, Pasalimani and greater Piraeus — renovations with local proof.",
+        "body": [
+          "Piraeus mixes older housing stock with strong demand for renovated apartments and short-term rentals. We deliver turnkey home, kitchen, bath and Airbnb renovations.",
+          "Completed work includes Kaminia (Thiras) and Pasalimani (Odyssea Androutsou) — see project pages for photos and details."
+        ],
+        "faq": [
+          {
+            "question": "Do you do Airbnb renovations in Piraeus?",
+            "answer": "Yes. We design hospitality-ready spaces: durable materials, practical kitchen/bath and aesthetics that support booking value."
+          },
+          {
+            "question": "Do you have projects in Piraeus?",
+            "answer": "Yes. Including Kaminia Thiras and the studio on Odyssea Androutsou in Pasalimani."
+          },
+          {
+            "question": "Do you cover Nikaia as well?",
+            "answer": "Yes. Nikaia and neighbouring municipalities are core service areas, with a completed loft in Nikaia."
+          },
+          {
+            "question": "How do I start an estimate for Piraeus?",
+            "answer": "Use the estimate form or call us. Select Piraeus as the area so we prioritise your project."
+          }
+        ]
+      },
+      "perioxes-athinon": {
+        "name": "Athens suburbs",
+        "metaTitle": "Renovations Athens suburbs | Filidis Group",
+        "metaDescription": "Renovations in Athens suburbs: Glyfada, Kallithea, Palaio Faliro, Nikaia and more. Filidis Group.",
+        "heading": "Renovations in Athens suburbs",
+        "subtitle": "Southern suburbs, coastal municipalities and dense neighbourhoods — with projects to prove it.",
+        "body": [
+          "For us, “Athens suburbs” means practical coverage beyond the narrow centre: Glyfada, Palaio Faliro, Kallithea, Nikaia, Agios Dimitrios and neighbouring towns.",
+          "Each municipality has different challenges — from coastal properties to older apartment blocks. We adapt design, materials and schedule accordingly."
+        ],
+        "faq": [
+          {
+            "question": "Which Athens suburbs do you cover?",
+            "answer": "Examples: Glyfada, Nikaia, Kallithea, Palaio Faliro, Agios Dimitrios, Peuki, Akadimia Platonos, plus Athens and Piraeus. Ask about your municipality."
+          },
+          {
+            "question": "Do you have projects in the southern suburbs?",
+            "answer": "Yes. In Glyfada we delivered dental and psychology clinics; in Palaio Faliro Euripidou; in Kallithea Irakleous."
+          },
+          {
+            "question": "Is your HQ in the suburbs?",
+            "answer": "Yes. We are based in Agios Dimitrios (Digeni Griva 2), a strong base for Athens, Piraeus and southern/central suburbs."
+          },
+          {
+            "question": "Do you renovate commercial spaces in the suburbs?",
+            "answer": "Yes. Clinics, offices and retail with the same quality standards as residential work."
+          }
+        ]
+      },
+      "glyfada": {
+        "name": "Glyfada",
+        "metaTitle": "Renovations Glyfada | Filidis Group",
+        "metaDescription": "Home and commercial renovations in Glyfada. Completed clinics and residential case work by Filidis Group.",
+        "heading": "Renovations in Glyfada",
+        "subtitle": "High-spec commercial and residential work in the southern suburbs.",
+        "body": [
+          "In Glyfada we have delivered high-spec commercial spaces — a dental clinic and a psychology clinic on Promytheos — with focus on flow and finish.",
+          "We also renovate homes and Airbnb units in Glyfada and Kato Glyfada."
+        ],
+        "faq": [
+          {
+            "question": "Do you renovate clinics in Glyfada?",
+            "answer": "Yes. We completed a dental clinic and a psychology clinic in Glyfada — see project pages."
+          },
+          {
+            "question": "Do you renovate homes in Glyfada?",
+            "answer": "Yes. Full and partial home, kitchen and bath renovations after a site visit."
+          },
+          {
+            "question": "Do you cover Palaio Faliro / Alimos?",
+            "answer": "Yes. Coastal southern suburbs are part of our core service area."
+          }
+        ]
+      },
+      "nikaia": {
+        "name": "Nikaia",
+        "metaTitle": "Renovations Nikaia | Filidis Group",
+        "metaDescription": "Apartment and Airbnb renovations in Nikaia. Completed 55 m² loft by Filidis Group.",
+        "heading": "Renovations in Nikaia",
+        "subtitle": "A completed loft and home renovations near Piraeus.",
+        "body": [
+          "In Nikaia we completed a 55 m² loft renovation — a clear example for owners and investors upgrading stock near Piraeus.",
+          "We handle full renovations, kitchens, baths and short-term rental prep in Nikaia and neighbouring towns."
+        ],
+        "faq": [
+          {
+            "question": "Do you have a completed project in Nikaia?",
+            "answer": "Yes. The 55 m² loft is in our portfolio with photos and details."
+          },
+          {
+            "question": "Do you do Airbnb in Nikaia?",
+            "answer": "Yes. We design for short-term rental performance without sacrificing material durability."
+          },
+          {
+            "question": "Do you also cover Piraeus from Nikaia?",
+            "answer": "Yes. Nikaia and Piraeus are daily work areas with multiple completed projects."
+          }
+        ]
+      },
+      "kallithea": {
+        "name": "Kallithea",
+        "metaTitle": "Renovations Kallithea | Filidis Group",
+        "metaDescription": "Home renovations in Kallithea. Completed Irakleous 81 m² project by Filidis Group.",
+        "heading": "Renovations in Kallithea",
+        "subtitle": "Close to central Athens — home renovations with proven work.",
+        "body": [
+          "In Kallithea we completed an 81 m² home renovation on Irakleous. The area combines centre access with demand for upgraded apartments.",
+          "We offer turnkey renovation, kitchen/bath upgrades and prep for rental or owner-occupancy."
+        ],
+        "faq": [
+          {
+            "question": "Do you have a project in Kallithea?",
+            "answer": "Yes. Irakleous 81 m² is in our completed portfolio."
+          },
+          {
+            "question": "Do you also do kitchen/bath-only renovations?",
+            "answer": "Yes. From single rooms to full renovations — with a clear quote after the site visit."
+          },
+          {
+            "question": "Do you cover neighbourhoods next to Kallithea?",
+            "answer": "Yes. Athens, Palaio Faliro, Nikaia and Piraeus are covered routinely."
+          }
+        ]
+      },
+      "palaio-faliro": {
+        "name": "Palaio Faliro",
+        "metaTitle": "Renovations Palaio Faliro | Filidis Group",
+        "metaDescription": "Home renovations in Palaio Faliro. Euripidou 85 m² project by Filidis Group.",
+        "heading": "Renovations in Palaio Faliro",
+        "subtitle": "A coastal suburb with demand for quality home renovations.",
+        "body": [
+          "In Palaio Faliro we deliver high-spec residential work — including Euripidou 85 m². The area suits both living and investment upgrades.",
+          "We handle full renovations and targeted interventions with respect for schedules and neighbours."
+        ],
+        "faq": [
+          {
+            "question": "Do you have a project in Palaio Faliro?",
+            "answer": "Yes. Euripidou 85 m² is in our portfolio."
+          },
+          {
+            "question": "Do you also renovate in Glyfada / Alimos?",
+            "answer": "Yes. Coastal southern suburbs are core service areas."
+          },
+          {
+            "question": "How do I book a site visit in Palaio Faliro?",
+            "answer": "Via the estimate form or by phone — we schedule a visit with no obligation."
+          }
+        ]
+      },
+      "agioi-dimitrios": {
+        "name": "Agios Dimitrios",
+        "metaTitle": "Renovations Agios Dimitrios | Filidis Group",
+        "metaDescription": "Filidis Group is based in Agios Dimitrios. Home and commercial renovations in the municipality and across Attica.",
+        "heading": "Renovations in Agios Dimitrios",
+        "subtitle": "Our HQ — Digeni Griva 2 — and local coverage for homes and commercial spaces.",
+        "body": [
+          "Filidis Group is based in Agios Dimitrios (Digeni Griva 2, 17342). From here we coordinate projects across Athens, Piraeus and the suburbs.",
+          "For local owners we offer fast site visits, clear quotes and turnkey renovation without middlemen."
+        ],
+        "faq": [
+          {
+            "question": "Where is Filidis Group based?",
+            "answer": "Digeni Griva 2, Agios Dimitrios 17342. See the map on the contact page."
+          },
+          {
+            "question": "Do you only work in Agios Dimitrios?",
+            "answer": "No. HQ is here, but we serve Athens, Piraeus and Athens suburbs every day."
+          },
+          {
+            "question": "How do I contact you for a local project?",
+            "answer": "Call +30 698 339 4713 / +30 694 719 3979 or use the estimate form."
+          }
+        ]
+      }
+    }
+  },
+  "odigoi": {
+    "hubMetaTitle": "Renovation guides Athens | Filidis Group",
+    "hubMetaDescription": "Practical guides for renovating in Athens and Attica: process, cost drivers, Airbnb and Buy–Renovate–Rent.",
+    "hubHeading": "Renovation guides",
+    "hubSubtitle": "Answers owners and investors ask before starting a project in Attica.",
+    "breadcrumb": "Guides",
+    "cta": "Request an estimate",
+    "guides": {
+      "anakainisi-athina": {
+        "metaTitle": "How renovations work in Athens | Filidis Group",
+        "metaDescription": "Process, cost drivers and timeline for home renovations in Athens. No fake prices — real methodology.",
+        "heading": "Renovating in Athens: process & what drives cost",
+        "subtitle": "What to expect from a turnkey renovation in Attica — step by step.",
+        "sections": [
+          {
+            "title": "1. Site visit and clear scope",
+            "text": "Every serious quote starts on site. We record existing conditions, MEP, plumbing and the desired outcome. Without a visit, online “price per m²” figures are misleading."
+          },
+          {
+            "title": "2. What drives cost",
+            "text": "Size, scope (full vs partial), material quality, building condition and crew access. In Athens, apartment-building rules also matter."
+          },
+          {
+            "title": "3. Timeline",
+            "text": "After quote approval we set phases: demolition, infrastructure, finishes, kitchen/bath. You get milestones — not vague dates."
+          },
+          {
+            "title": "4. Why a local company",
+            "text": "Crews who know Attica reduce supply and permit delays. Filidis Group is based in Agios Dimitrios with projects in Athens, Piraeus and the suburbs."
+          }
+        ],
+        "faq": [
+          {
+            "question": "Do you give a price without a site visit?",
+            "answer": "We can outline a range from a description, but a binding quote only after a site visit — to avoid surprises."
+          },
+          {
+            "question": "Do you handle permits?",
+            "answer": "We coordinate required steps for the project and work with engineers when needed."
+          }
+        ]
+      },
+      "airbnb-attiki": {
+        "metaTitle": "Airbnb renovation Attica | Filidis Group",
+        "metaDescription": "How we design short-term rental renovations in Athens and Piraeus: durability, aesthetics and function.",
+        "heading": "Airbnb renovations in Attica",
+        "subtitle": "Spaces that withstand hospitality use and support booking value — across Athens, Piraeus and suburbs.",
+        "sections": [
+          {
+            "title": "Goal: yield without rapid wear",
+            "text": "We choose durable, easy-clean materials with photography-friendly aesthetics for listing platforms."
+          },
+          {
+            "title": "Kitchen & bath first",
+            "text": "These rooms drive guest reviews. We optimise flow, storage and lighting."
+          },
+          {
+            "title": "Local examples",
+            "text": "Projects such as the Nikaia loft and Piraeus apartments show how we upgrade older stock into competitive stays."
+          }
+        ],
+        "faq": [
+          {
+            "question": "Do you only renovate or also manage?",
+            "answer": "We focus on renovation and handover. For investment programs we can discuss the operating model."
+          },
+          {
+            "question": "Where have you done Airbnb work?",
+            "answer": "Examples include Nikaia and Piraeus — see project pages and our Airbnb renovation service."
+          }
+        ]
+      },
+      "buy-renovate-rent": {
+        "metaTitle": "Buy Renovate Rent Athens | Filidis Group",
+        "metaDescription": "How Buy–Renovate–Rent works in Athens with Filidis Group: buy, renovate and rent.",
+        "heading": "Buy – Renovate – Rent in Athens",
+        "subtitle": "Acquire, renovate and rent with a local construction team — for steady returns in Attica.",
+        "sections": [
+          {
+            "title": "The model",
+            "text": "A property with upside is selected, renovated to rental standard and leased — reducing the investor’s day-to-day technical load."
+          },
+          {
+            "title": "Why Athens / Piraeus",
+            "text": "Steady demand for quality apartments near transport, universities and tourism. Local knowledge reduces selection and renovation mistakes."
+          },
+          {
+            "title": "Link to Golden Visa / Flip",
+            "text": "Depending on your goal, the same team can support other investment programs — without changing contractors mid-project."
+          }
+        ],
+        "faq": [
+          {
+            "question": "Do I need to live in Greece?",
+            "answer": "Not necessarily. We support international investors (Greek, English, Russian) with clear communication and progress updates."
+          },
+          {
+            "question": "Where do I start?",
+            "answer": "On the Investment Programs page or via contact marking interest in Buy–Renovate–Rent."
+          }
+        ]
+      }
+    }
+  },
+  "anakainiseisFaq": {
+    "title": "Frequently asked questions",
+    "spitiou": [
+      {
+        "question": "How long does a home renovation take in Athens?",
+        "answer": "It depends on size and scope. After the site visit we commit to a phased timeline — typically weeks to a few months for a full renovation."
+      },
+      {
+        "question": "Do you serve Glyfada, Nikaia and Kallithea?",
+        "answer": "Yes. We have completed or ongoing projects in these areas, as well as Athens and Piraeus."
+      },
+      {
+        "question": "What does turnkey renovation include?",
+        "answer": "Design where needed, demolition, MEP, floors, kitchen/bath, painting and handover with one project coordinator."
+      },
+      {
+        "question": "Do you renovate for Golden Visa?",
+        "answer": "Yes. We support investors renovating properties aimed at Golden Visa or rental use in Attica."
+      }
+    ],
+    "kouzinas": [
+      {
+        "question": "Can you renovate only the kitchen?",
+        "answer": "Yes. Targeted kitchen renovations across Athens, Piraeus and suburbs, respecting the rest of the home."
+      },
+      {
+        "question": "Do you have real kitchen project examples?",
+        "answer": "Yes — see project pages (e.g. Nikaia, Piraeus) and the video gallery on the kitchen page."
+      }
+    ],
+    "mpaniou": [
+      {
+        "question": "How long does a bathroom renovation take?",
+        "answer": "Usually days to a few weeks, depending on plumbing, tiling and access. We lock dates after the site visit."
+      },
+      {
+        "question": "Do you renovate baths in older Athens/Piraeus buildings?",
+        "answer": "Yes. We have experience with older networks and apartment-building constraints across Attica."
+      }
+    ],
+    "airbnb": [
+      {
+        "question": "Do you do Airbnb renovations in Piraeus?",
+        "answer": "Yes. Piraeus and Nikaia are core areas for short-term rental renovations."
+      },
+      {
+        "question": "Do you optimise for guest reviews?",
+        "answer": "We design for guest comfort, durable materials and photogenic spaces — key to platform ratings."
+      }
+    ]
+  }
+}
